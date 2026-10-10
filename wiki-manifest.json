@@ -6,8 +6,8 @@
       "export": "8ada7c70333e188236017ff0e88e56242b895ad8c3e5b9750e7906e219cd5155"
     },
     "_Sidebar.md": {
-      "source": "643fac7b745d6d9cd1e27bba7a43c8f0ee2395616bb5d51b8060ae846ef8c540",
-      "export": "279d140b6ea1257802469388f6e815acb6bc6ce31aa4c397c5c1c0209584e02b"
+      "source": "41263fd722bada067d13e1690d698f5a74a91109b9b6561b37899fb574469e3c",
+      "export": "bf1885b6739c7abc8ccf0e19acff3c3813d00e6094e9b1ee554c7f3fe71958ba"
     },
     "assets/application-routes.jpg": {
       "source": "19e090cfd1e064a6438afe67e1fe1a5e939b88d6bf424430584b3c3736db0c25",
@@ -217,10 +217,6 @@
       "source": "14f8602045f5ca28930e37a33df4b528ad5c46ffc48ab5981895417b502eeb11",
       "export": "14f8602045f5ca28930e37a33df4b528ad5c46ffc48ab5981895417b502eeb11"
     },
-    "assets/tutorial/setup-helper.jpg": {
-      "source": "1f507633f6b745276ed759bf3220109609708955318edaaf6e0fa4846a1f3f7f",
-      "export": "1f507633f6b745276ed759bf3220109609708955318edaaf6e0fa4846a1f3f7f"
-    },
     "assets/tutorial/shouqianba-fields.jpg": {
       "source": "6caef05e5f7fedabca5ec2be5ce88877366c159e851cc7d469b75a8843600e23",
       "export": "6caef05e5f7fedabca5ec2be5ce88877366c159e851cc7d469b75a8843600e23"
@@ -257,10 +253,6 @@
       "source": "07164d953d6238a2a743fa7bb79d945ff26df23088097ac27aa1336fddaaa89b",
       "export": "07164d953d6238a2a743fa7bb79d945ff26df23088097ac27aa1336fddaaa89b"
     },
-    "examples/setup-helper.html": {
-      "source": "da603c46fe7036f3abb518fd6dd6c121f081be4e529be5a439919eb1c6524985",
-      "export": "da603c46fe7036f3abb518fd6dd6c121f081be4e529be5a439919eb1c6524985"
-    },
     "examples/supervisor.conf.example": {
       "source": "833eaab0609be03b6737a02215b3336becd4d8e526b78ee3e5aac94c4dfa85c6",
       "export": "a1a83a00c3a67eb61cf6e67c80636826e60297f7b8ad2ea917f9ff2093fcdf82"
@@ -270,12 +262,12 @@
       "export": "7bab918154f8ccfe55a5f263795474b667783568656fab00e0a36ded1ce040da"
     },
     "Home.md": {
-      "source": "c56c8fd62f41376a6abb8b20f9134070fc5e67736ba586110ad1f7c6c01f0b44",
-      "export": "e91aee1a14030aa455d26ff6ec2a050902c029d0931a619ae07586b62bd65fdc"
+      "source": "9bacc958809eb0c28591498ca0cd7da07282790ebfc2fe22f7f48ca34acaf38b",
+      "export": "bab03fcc8f6c0b746ef23c85c61b3ecb2e4b613b273e95331da66455d89ec7d9"
     },
     "Wiki-发布工具.md": {
-      "source": "5ac039b514f5b7dc01772417687a9cb4231db51bbdb8b2363add15dff6f35b72",
-      "export": "3d74c90a0c4c31db673ef9650c9776e8ac2330e0d3f1c6a825f5812c71f8427f"
+      "source": "a8a0fc625bc4968ae9429bbb0bd36380df176f9b7b1c27fea42ad012a5eea32a",
+      "export": "17316651fdf037660a50e41f89d5f8e325edc963ec41fdafcf3b6e2e4929da7e"
     },
     "tools/render-flows.php": {
       "source": "9ace3a08f2cef3465d1d529404f78b1c2c007564008fb31db59096de0dcb5807",
@@ -286,16 +278,16 @@
       "export": "7c018734a24708c1439892b00ee2547991e28b73b40e2a78d7ab64d83272f2e7"
     },
     "V1-01-开始阅读.md": {
-      "source": "d5ef6089e1048f631fa47566bdcab2f9149b53bc956284a1b5e99216e794e6a6",
-      "export": "54a1ff8f83c8384c252de13bd379141b2bda6153d780988c7fbf9f04c54bc4ff"
+      "source": "c5a4f4808dd443ab2bca70224157553972c9064ba70406372dd1a920d1f8fff9",
+      "export": "ade61f1e5df632ab2d6d4e4eb32548e638af491205ec390555bb347544da18a7"
     },
     "V1-02-项目介绍与能力清单.md": {
       "source": "e38763102d48e3fce366cb95c622460117591aa555ce0f0508e9c414322b85e0",
       "export": "e38763102d48e3fce366cb95c622460117591aa555ce0f0508e9c414322b85e0"
     },
     "V1-03-安装与环境要求.md": {
-      "source": "5f7c6ca1de1b0de4569c8a45c9e66f2e9dde374713715442d40600e23131dfe8",
-      "export": "02a25a8d2b05e9312087d4501f1d61ef54762c71bf63aea9808f8c67929e4c3c"
+      "source": "8274bf34dfae31ace6d4fd94e08d237c34e11c9b65514b03cdbcf005e11b7b20",
+      "export": "873f8c4d9f7e375499ef764f016bf8ea4853998fd76a4c46438787670018487b"
     },
     "V1-04-完成第一笔收款.md": {
       "source": "b5e4573b9907fd1fc992e2ebfe16234c88e61c587dbf41a89c7cc7e1fdbbc94b",
@@ -306,12 +298,12 @@
       "export": "c08e26b8e05e508b38c89b06e48e6cf0cc64a170cec9edee159fa975315902c3"
     },
     "V1-06-收款通道与支付方式.md": {
-      "source": "8c7b8aa007e5f0ab8c33f4c55c6f3373d727b9c02a14c7ffcccc1d7ac0b69eff",
-      "export": "db5204cc6392632a1acf9dbb114b073e02b7be674ff4263f5fe0b983f3603bef"
+      "source": "0679c323f27a0fc69303c69deca305aee26c726e3d9c3f182ccf906083c1c112",
+      "export": "5d30e36313e9eb0d56d529cbb3d0cab0bc4e4afb709a86ffac32554977bbc89d"
     },
     "V1-07-插件管理与配置约定.md": {
-      "source": "f8d96271ce692220eebe44e9dedba168aeacc61b937f938f0347eeeb344d0335",
-      "export": "e3c213ad62bc0d4208ae7f19a7be7292c0baffc405cc332be83c899b3bee3e13"
+      "source": "629b265c2773555ba519b4d8a9e4e99aa48dd87cbce1d015bce7fd2dbad57e90",
+      "export": "1f66aa6b225c48d0cf66aa3443ad1cc8081833beeca9ecd2cfdecaf275e74be2"
     },
     "V1-08-默认路由与轮询策略.md": {
       "source": "e4a665569edccd6a6b21f49a5e1e9a42b89b06eb6b2cbdd003a9c4f8f08391fb",
@@ -326,12 +318,12 @@
       "export": "cbb3a690a9ed6ca07fd34575b94e47a4811b63cd56e47bbfa7379eb40af90849"
     },
     "V1-11-微信手机与PC监听.md": {
-      "source": "317d05d08d64266980fac1891c5a7ac541b9f4b244350769a329ed91b0178f98",
-      "export": "d05a6e04074fff53494125f24f6effa046523548e299f15b235f38928d8db558"
+      "source": "a5abed093865e580161b36782ce6a16bcddfc1d22f21d1457874ab11ce863395",
+      "export": "821e0f77abd80b245fdc734735513a46b5a4d4819f541e9a9391f85d2456cbd3"
     },
     "V1-12-支付宝手机监听.md": {
-      "source": "e5c68f47057584c681aa77ad94d15f584361ce91a93d2944fac9a2b4245b0bb8",
-      "export": "69e7d757469688258f043745b406f5d2754aaa2ae749e8bc71f5fd0e46a8c81b"
+      "source": "c76e39785ad2b21d0c486acc055979a68a1a42b17c77937a6b6e196781c25e1b",
+      "export": "ea249b79cf5dafc30a61ce7d04dc2217444e6da9309f625b0b662058c4333351"
     },
     "V1-13-支付宝账单收款.md": {
       "source": "7c03350b48225753963275cf67a7b3f2be438d2c09ea0f1cc26be9792e6c31c9",
@@ -354,16 +346,16 @@
       "export": "ab0961003f898060f4f50392da0ebaff15ecc3d340477f1c2451e681db240a09"
     },
     "V1-18-部署与后台任务.md": {
-      "source": "941ada271d9ef81af3643889724f5c9cb51f552ede0dd26321e81d41c57f9a0a",
-      "export": "f1df9fd3279662e5e5195d00c2a2bd9421af8696d155258d4592278619e943ab"
+      "source": "c634aa3ee4f864bd0ef19b29d3de947817ee2f8df6461a15f146eefd325efa07",
+      "export": "1732c30c22cc4082d3b7f7356e01fdc19089766608fbf5070e457d0b6ac3c7f2"
     },
     "V1-19-备份恢复与域名迁移.md": {
       "source": "bce56510260b59d23bb3a301820acc7e6a58079a8acfe2e3ab51d0120231d0d7",
       "export": "e3d29eb81115d57f69b0fb60cb701380a67ec411a4aeced88a6415c644e3da2c"
     },
     "V1-20-常见问题与运行排查.md": {
-      "source": "4532caa9f1021db2c2affba8031705533e847e6388309cad789fe36077838879",
-      "export": "9bd92b72f20419dc99d936887046253126b5b94b4afc3528a5f0138093352407"
+      "source": "df78e78395e2d2f361a62ada732435f099f75aa9797d4d9654a24bbdb604ed09",
+      "export": "4e5d8a6a28f81b2e29cb17ea4e4db19a7dc778f54d07afd0d58bf94f38cb5a17"
     },
     "V1-21-开发环境与目录结构.md": {
       "source": "6ca73e63529432d0992d91b032f8940e70c4e642742e7711b714a0f040efed43",
@@ -405,13 +397,9 @@
       "source": "26ebadb38387c75e2b6a53612298358b2282efd673bcab74e5867b0e377f1ce5",
       "export": "f0eb4c374068c242e5327d3d05f9e604926aaa1a92d3d0407ad21603e4f3798e"
     },
-    "新手-复制命令助手.md": {
-      "source": "5d471de97ef9eab6b68e650230096c47bbe935a898e0ede3e783bd10a2875da5",
-      "export": "bd4be6034a6a77374513c89a4663cae0558d42af926e17ebfdbaafc003202397"
-    },
     "新手-宝塔建站准备.md": {
-      "source": "d45465a17dea6029f747ab97a0c38202909b58307aaf2d691d4476f13e8d82ad",
-      "export": "2f6c7e91a644b358da1d1690a8afa5c8e3e2e259f0d4fd215d3110914e137acd"
+      "source": "f0d5e773ecaede37ac919659488ceb67d2e0a04a010eb91a8e4d11c6d4759600",
+      "export": "6ae47b4356a71929a932f37f29a35c29b95e8b2cc0d1ac40790a5affe4c5e06b"
     },
     "旧版-使用百问百答.md": {
       "source": "21fc94c7515490962c186ab590323b521998a7dfa74103215cb228219c007c27",
