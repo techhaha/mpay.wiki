@@ -1,6 +1,6 @@
 # MPAY V1 文档
 
-![MPAY](https://raw.githubusercontent.com/wiki/techhaha/mpay/assets/mpay-logo.svg)
+<img src="https://raw.githubusercontent.com/wiki/techhaha/mpay/assets/mpay-logo.svg" alt="MPAY" width="220">
 
 **让个人收款更加轻松便捷。**
 
