@@ -6,11 +6,19 @@
 
 这里是 MPAY V1 **ThinkPHP 重构版**的使用与开发文档，对应代码分支 `v1`。本版目前处于开发阶段；旧版发行包及 MPAY V2 请使用各自文档。
 
-第一次使用，从 [安装](https://github.com/techhaha/mpay/wiki/V1-03-%E5%AE%89%E8%A3%85%E4%B8%8E%E7%8E%AF%E5%A2%83%E8%A6%81%E6%B1%82)开始；已经安装，从[第一笔收款](https://github.com/techhaha/mpay/wiki/V1-04-%E5%AE%8C%E6%88%90%E7%AC%AC%E4%B8%80%E7%AC%94%E6%94%B6%E6%AC%BE)开始；为网站对接接口，直接阅读[接入指南](https://github.com/techhaha/mpay/wiki/V1-15-%E4%B8%9A%E5%8A%A1%E7%BD%91%E7%AB%99%E6%8E%A5%E5%85%A5)。
+## 你现在要做什么？
+
+| 你的情况 | 从这里开始 |
+| --- | --- |
+| 第一次安装，不熟悉这些名字 | [准备资料与名词](https://github.com/techhaha/mpay/wiki/%E6%96%B0%E6%89%8B-%E5%87%86%E5%A4%87%E8%B5%84%E6%96%99%E4%B8%8E%E5%90%8D%E8%AF%8D) → [宝塔建站准备](https://github.com/techhaha/mpay/wiki/%E6%96%B0%E6%89%8B-%E5%AE%9D%E5%A1%94%E5%BB%BA%E7%AB%99%E5%87%86%E5%A4%87) → [安装](https://github.com/techhaha/mpay/wiki/V1-03-%E5%AE%89%E8%A3%85%E4%B8%8E%E7%8E%AF%E5%A2%83%E8%A6%81%E6%B1%82) → [第一笔收款](https://github.com/techhaha/mpay/wiki/V1-04-%E5%AE%8C%E6%88%90%E7%AC%AC%E4%B8%80%E7%AC%94%E6%94%B6%E6%AC%BE) |
+| 已安装，想接入自己的商城 | [应用与凭证](https://github.com/techhaha/mpay/wiki/V1-05-%E5%BA%94%E7%94%A8%E4%B8%8E%E6%8E%A5%E5%85%A5%E5%87%AD%E8%AF%81) → [业务网站接入](https://github.com/techhaha/mpay/wiki/V1-15-%E4%B8%9A%E5%8A%A1%E7%BD%91%E7%AB%99%E6%8E%A5%E5%85%A5) |
+| 已经收款，商城没有更新 | [查看商户通知](https://github.com/techhaha/mpay/wiki/V1-10-%E5%95%86%E6%88%B7%E9%80%9A%E7%9F%A5%E4%B8%8E%E4%BA%BA%E5%B7%A5%E5%A4%84%E7%90%86) → [按现象排查](https://github.com/techhaha/mpay/wiki/V1-20-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%8E%92%E6%9F%A5) |
+| 不知道命令中的路径怎么改 | [复制命令助手](https://github.com/techhaha/mpay/wiki/%E6%96%B0%E6%89%8B-%E5%A4%8D%E5%88%B6%E5%91%BD%E4%BB%A4%E5%8A%A9%E6%89%8B) |
+| 想开发接口或插件 | [开发入口](https://github.com/techhaha/mpay/wiki/V1-21-%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E4%B8%8E%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84) |
 
 安装会创建默认应用和默认轮询组。新增并启用通道后，即可使用默认收款路由，不需要先配置复杂的通道分组。
 
-![管理工作台（演示数据）](https://raw.githubusercontent.com/wiki/techhaha/mpay/assets/dashboard.png)
+![管理工作台（演示数据）](https://raw.githubusercontent.com/wiki/techhaha/mpay/assets/dashboard.jpg)
 
 ## 开始使用
 

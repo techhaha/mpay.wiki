@@ -25,7 +25,8 @@ RAW = 'https://raw.githubusercontent.com/wiki/techhaha/mpay/'
 LINK = re.compile(r'(!?\[[^\]\n]*\]\()([^\s)]+)([^)\n]*\))')
 HTML_LINK = re.compile(r'((?:src|href)=["\'])([^"\']+)(["\'])')
 FENCE = re.compile(r'^```[^\n]*\n.*?^```\s*$', re.M | re.S)
-ALLOWED_SUFFIXES = {'.md', '.png', '.svg', '.php', '.example', '.py'}
+RASTER_SUFFIXES = {'.png', '.jpg', '.jpeg'}
+ALLOWED_SUFFIXES = {'.md', '.svg', '.php', '.example', '.py', '.html'} | RASTER_SUFFIXES
 
 
 def files() -> list[Path]:
@@ -83,6 +84,15 @@ def check() -> list[Path]:
     public = files()
     errors = []
     for path in public:
+        # A browser capture may return JPEG regardless of its chosen filename.
+        # Reject mismatched formats before export; visual correctness still
+        # requires opening the saved file and reviewing the rendered tutorial.
+        if path.suffix in RASTER_SUFFIXES:
+            data = path.read_bytes()
+            valid = (data.startswith(b'\x89PNG\r\n\x1a\n') if path.suffix == '.png'
+                     else data.startswith(b'\xff\xd8\xff') and data.endswith(b'\xff\xd9'))
+            if not valid:
+                errors.append(f'{path.relative_to(SOURCE)}: image bytes do not match filename')
         if path.suffix != '.md':
             continue
         body = path.read_text(encoding='utf-8')
@@ -128,8 +138,8 @@ def check() -> list[Path]:
 def render(path: Path, platform: str) -> bytes:
     if path.suffix != '.md':
         # Git normalizes text to LF; hash the actual committed representation,
-        # not Windows checkout line endings. PNG is the only binary asset type.
-        return path.read_bytes() if path.suffix == '.png' else path.read_text(encoding='utf-8').encode('utf-8')
+        # not Windows checkout line endings. Raster images remain byte-exact.
+        return path.read_bytes() if path.suffix in RASTER_SUFFIXES else path.read_text(encoding='utf-8').encode('utf-8')
 
     def replace(match: re.Match[str]) -> str:
         resolved = resolve_link(path, match.group(2))

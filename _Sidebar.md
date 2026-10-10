@@ -4,6 +4,9 @@ ThinkPHP 重构版 · v1 分支
 
 ## 开始使用
 
+- [新手准备资料与名词](https://github.com/techhaha/mpay/wiki/%E6%96%B0%E6%89%8B-%E5%87%86%E5%A4%87%E8%B5%84%E6%96%99%E4%B8%8E%E5%90%8D%E8%AF%8D)
+- [宝塔建站准备](https://github.com/techhaha/mpay/wiki/%E6%96%B0%E6%89%8B-%E5%AE%9D%E5%A1%94%E5%BB%BA%E7%AB%99%E5%87%86%E5%A4%87)
+- [复制命令助手](https://github.com/techhaha/mpay/wiki/%E6%96%B0%E6%89%8B-%E5%A4%8D%E5%88%B6%E5%91%BD%E4%BB%A4%E5%8A%A9%E6%89%8B)
 - [01 · 开始阅读](https://github.com/techhaha/mpay/wiki/V1-01-%E5%BC%80%E5%A7%8B%E9%98%85%E8%AF%BB)
 - [02 · 项目介绍与能力清单](https://github.com/techhaha/mpay/wiki/V1-02-%E9%A1%B9%E7%9B%AE%E4%BB%8B%E7%BB%8D%E4%B8%8E%E8%83%BD%E5%8A%9B%E6%B8%85%E5%8D%95)
 - [03 · 安装与环境要求](https://github.com/techhaha/mpay/wiki/V1-03-%E5%AE%89%E8%A3%85%E4%B8%8E%E7%8E%AF%E5%A2%83%E8%A6%81%E6%B1%82)

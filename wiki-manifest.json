@@ -6,26 +6,26 @@
       "export": "8ada7c70333e188236017ff0e88e56242b895ad8c3e5b9750e7906e219cd5155"
     },
     "_Sidebar.md": {
-      "source": "89d38e5dadae80f50b50c65585536a17d2f31bc6e25465bb7bae423df76dbfcb",
-      "export": "d564d61e1c9d469329eb80f0d23a91b08fa381a53302c456747007f4bdac5805"
+      "source": "db27995ec74d16c975ece1ac98a6d3a8e9f61a43090ac9c5a5b1618ef513cb2c",
+      "export": "089338d3d861877d099981cbae7e480369b0d6a45f958fb96f6574463ee1063c"
     },
-    "assets/application-routes.png": {
+    "assets/application-routes.jpg": {
       "source": "19e090cfd1e064a6438afe67e1fe1a5e939b88d6bf424430584b3c3736db0c25",
       "export": "19e090cfd1e064a6438afe67e1fe1a5e939b88d6bf424430584b3c3736db0c25"
     },
-    "assets/applications.png": {
+    "assets/applications.jpg": {
       "source": "cd8488d9a10be0f236201c0d96476d3ee986b6d71aab017e56e841105bc2bdec",
       "export": "cd8488d9a10be0f236201c0d96476d3ee986b6d71aab017e56e841105bc2bdec"
     },
-    "assets/channel-wizard.png": {
+    "assets/channel-wizard.jpg": {
       "source": "49fcad67d173e581f298485a184c66f7eb5876a22cd5a80d035b76177e2af871",
       "export": "49fcad67d173e581f298485a184c66f7eb5876a22cd5a80d035b76177e2af871"
     },
-    "assets/channels.png": {
+    "assets/channels.jpg": {
       "source": "f7087202bbdc12044ae0dd6d0f5a679d55db52a4851c349fad61e6025297c9a9",
       "export": "f7087202bbdc12044ae0dd6d0f5a679d55db52a4851c349fad61e6025297c9a9"
     },
-    "assets/dashboard.png": {
+    "assets/dashboard.jpg": {
       "source": "daf824c93dc2f0b03dce4bf1e3e9e595d214997b36f5003b5a125ce02ac7d980",
       "export": "daf824c93dc2f0b03dce4bf1e3e9e595d214997b36f5003b5a125ce02ac7d980"
     },
@@ -37,13 +37,193 @@
       "source": "b93b1330c384633e44381143fd1aaba2b37f08763cb648d9a9583177785afcf9",
       "export": "b93b1330c384633e44381143fd1aaba2b37f08763cb648d9a9583177785afcf9"
     },
-    "assets/order-detail.png": {
+    "assets/order-detail.jpg": {
       "source": "96dc498a6df30417123db619c914d8d5dfde34548134518068d7f4cb4137334f",
       "export": "96dc498a6df30417123db619c914d8d5dfde34548134518068d7f4cb4137334f"
     },
     "assets/payment-flow.png": {
       "source": "f4c5a8f8ccc7d33e17770d564cd07bf24084a28b91abeca11f7d6a7a27a3f69a",
       "export": "f4c5a8f8ccc7d33e17770d564cd07bf24084a28b91abeca11f7d6a7a27a3f69a"
+    },
+    "assets/tutorial/admin-login.jpg": {
+      "source": "c8ef33a3efb6cb31be7ce9c10132b25173b9ba92d2f5f7cf6cc05fa4508774b9",
+      "export": "c8ef33a3efb6cb31be7ce9c10132b25173b9ba92d2f5f7cf6cc05fa4508774b9"
+    },
+    "assets/tutorial/alipay-bill-fields.jpg": {
+      "source": "d4b130a73de16e8462abc5de32ce40f327b517b6cef6c6f3acef6a875feb06cf",
+      "export": "d4b130a73de16e8462abc5de32ce40f327b517b6cef6c6f3acef6a875feb06cf"
+    },
+    "assets/tutorial/application-credentials.jpg": {
+      "source": "74f9e2dbf2b5fc78b950667902c47b73db4613a73257f3a7533c8265a48e7e03",
+      "export": "74f9e2dbf2b5fc78b950667902c47b73db4613a73257f3a7533c8265a48e7e03"
+    },
+    "assets/tutorial/application-edit.jpg": {
+      "source": "3b58300425c0c0619f634ec9e174261f338c8a99bb7fdc26d3c19c2fd35a99b8",
+      "export": "3b58300425c0c0619f634ec9e174261f338c8a99bb7fdc26d3c19c2fd35a99b8"
+    },
+    "assets/tutorial/application-new.jpg": {
+      "source": "145c2a9282e656332a124c835988947ce3e36e6c69f7d8450a9d61732c3e0712",
+      "export": "145c2a9282e656332a124c835988947ce3e36e6c69f7d8450a9d61732c3e0712"
+    },
+    "assets/tutorial/cashier-alipay.jpg": {
+      "source": "5a89b9131fd212c29acf16b05ebdb634e4f8bff57af4976395f22cd6afa225bb",
+      "export": "5a89b9131fd212c29acf16b05ebdb634e4f8bff57af4976395f22cd6afa225bb"
+    },
+    "assets/tutorial/cashier-methods.jpg": {
+      "source": "8f3551ab0919ae8a2c35698b7830dd7b07aacd00a126e346e0f4626fd569c8ef",
+      "export": "8f3551ab0919ae8a2c35698b7830dd7b07aacd00a126e346e0f4626fd569c8ef"
+    },
+    "assets/tutorial/cashier-success.jpg": {
+      "source": "8aef911048c021904bc3b8aa89fbf5a20648c68ecc41385adfa9cc2f50150283",
+      "export": "8aef911048c021904bc3b8aa89fbf5a20648c68ecc41385adfa9cc2f50150283"
+    },
+    "assets/tutorial/cashier-wechat-remark.jpg": {
+      "source": "5efff0b657bdd17f7dd555b81ba71a5d757a9c2949eb438d13bc886307e98ae7",
+      "export": "5efff0b657bdd17f7dd555b81ba71a5d757a9c2949eb438d13bc886307e98ae7"
+    },
+    "assets/tutorial/channel-enabled.jpg": {
+      "source": "44731b1c7c0b5d52505298d0d3389f190a2762159efe18f51fecd2f7a7600d76",
+      "export": "44731b1c7c0b5d52505298d0d3389f190a2762159efe18f51fecd2f7a7600d76"
+    },
+    "assets/tutorial/channel-notify-address.jpg": {
+      "source": "895bdae919275e19719321be41235e101c1033cc150d3796fbf4ca60d09b5cfe",
+      "export": "895bdae919275e19719321be41235e101c1033cc150d3796fbf4ca60d09b5cfe"
+    },
+    "assets/tutorial/channel-step-1.jpg": {
+      "source": "e2fa5f169b44c189b16e8d4c56a07baf52b7f9e2cfc495f82b212f6c0aff6e83",
+      "export": "e2fa5f169b44c189b16e8d4c56a07baf52b7f9e2cfc495f82b212f6c0aff6e83"
+    },
+    "assets/tutorial/channel-step-2.jpg": {
+      "source": "b04d5fdba7bac48c3878ae49e69fd3b41bc96b23d60da627e8e0d4fefad0b518",
+      "export": "b04d5fdba7bac48c3878ae49e69fd3b41bc96b23d60da627e8e0d4fefad0b518"
+    },
+    "assets/tutorial/channel-step-3.jpg": {
+      "source": "d87d15b39970a49ee3af57ffbbb5b0075b7e4b53033eafd1ebdd0af58615bff9",
+      "export": "d87d15b39970a49ee3af57ffbbb5b0075b7e4b53033eafd1ebdd0af58615bff9"
+    },
+    "assets/tutorial/channel-step-4-bottom.jpg": {
+      "source": "fae21dd6e984b3bd486e1406bd91a75510bdfceb1084e535e69d15b891bf1bd2",
+      "export": "fae21dd6e984b3bd486e1406bd91a75510bdfceb1084e535e69d15b891bf1bd2"
+    },
+    "assets/tutorial/channel-step-4.jpg": {
+      "source": "30aabed4d9928bfdb8840af17a268664115d77d053acc31166c4b3a33148b261",
+      "export": "30aabed4d9928bfdb8840af17a268664115d77d053acc31166c4b3a33148b261"
+    },
+    "assets/tutorial/dashboard-empty.jpg": {
+      "source": "5220b484749ac28b781c0257d9d3e4f53b1e7f35a2ed8eef270cbf6513a41e3a",
+      "export": "5220b484749ac28b781c0257d9d3e4f53b1e7f35a2ed8eef270cbf6513a41e3a"
+    },
+    "assets/tutorial/default-application.jpg": {
+      "source": "70eb0680fe4df4a59d0d38fc71b3c86838fdbe47c8499f27c16aa2824f260046",
+      "export": "70eb0680fe4df4a59d0d38fc71b3c86838fdbe47c8499f27c16aa2824f260046"
+    },
+    "assets/tutorial/default-routing-empty.jpg": {
+      "source": "7f6c53fad84f7e61ed70b57301baa1a4feae3654b35ac57944fde282cb3fd302",
+      "export": "7f6c53fad84f7e61ed70b57301baa1a4feae3654b35ac57944fde282cb3fd302"
+    },
+    "assets/tutorial/default-routing-ready.jpg": {
+      "source": "217ab1bc61963e73012bc52364adec70581d7f42e47e16b2a3dfde54f0145fed",
+      "export": "217ab1bc61963e73012bc52364adec70581d7f42e47e16b2a3dfde54f0145fed"
+    },
+    "assets/tutorial/install-administrator.jpg": {
+      "source": "e59f73142b319c3957e57d9355a449a916b41d9748bcdafaf1c67b425ef63ff0",
+      "export": "e59f73142b319c3957e57d9355a449a916b41d9748bcdafaf1c67b425ef63ff0"
+    },
+    "assets/tutorial/install-complete.jpg": {
+      "source": "8e0d2795bc2e133063ba4c24dc8cc165c3af6b1f2272c8acef694cb60c58c6d0",
+      "export": "8e0d2795bc2e133063ba4c24dc8cc165c3af6b1f2272c8acef694cb60c58c6d0"
+    },
+    "assets/tutorial/install-database.jpg": {
+      "source": "d0c82ea1d24ca871b9e79872705fc3afdd027b1066377966b75a348c79cf1d36",
+      "export": "d0c82ea1d24ca871b9e79872705fc3afdd027b1066377966b75a348c79cf1d36"
+    },
+    "assets/tutorial/install-environment.jpg": {
+      "source": "fc2c92e178f9f024a3e8a00f5fa5186d9c35b634f6e72e8bc62603e5b22a4fb8",
+      "export": "fc2c92e178f9f024a3e8a00f5fa5186d9c35b634f6e72e8bc62603e5b22a4fb8"
+    },
+    "assets/tutorial/key-password-check.jpg": {
+      "source": "b12f1ae55704da3cb4adf03031ceb17b406e8e44db11a7a74269140c1c496428",
+      "export": "b12f1ae55704da3cb4adf03031ceb17b406e8e44db11a7a74269140c1c496428"
+    },
+    "assets/tutorial/manual-confirm-held.jpg": {
+      "source": "9be72e3b47cf18cc0da6cbfe35c03f2df72d86274ba24e1bb1791dab5a10636c",
+      "export": "9be72e3b47cf18cc0da6cbfe35c03f2df72d86274ba24e1bb1791dab5a10636c"
+    },
+    "assets/tutorial/merchant-order-form.jpg": {
+      "source": "048031ad5279dafa1db9489c04cde0a191569ee2e110510b8461368cd467418a",
+      "export": "048031ad5279dafa1db9489c04cde0a191569ee2e110510b8461368cd467418a"
+    },
+    "assets/tutorial/merchant-response-fail.jpg": {
+      "source": "568a7d9e232a32f7a91589f8a98028e7b3dab98ccb86ec67c2efba966ebebb22",
+      "export": "568a7d9e232a32f7a91589f8a98028e7b3dab98ccb86ec67c2efba966ebebb22"
+    },
+    "assets/tutorial/merchant-response-success.jpg": {
+      "source": "2a561302c581f117a48dc9783385e25725aaf9897f2ee8232138dcaff83b29df",
+      "export": "2a561302c581f117a48dc9783385e25725aaf9897f2ee8232138dcaff83b29df"
+    },
+    "assets/tutorial/merchant-success.jpg": {
+      "source": "74c02f01d62517b52e65f02af03cb71042ac7a26805fbdf6394c1b5116751e6b",
+      "export": "74c02f01d62517b52e65f02af03cb71042ac7a26805fbdf6394c1b5116751e6b"
+    },
+    "assets/tutorial/notification-held.jpg": {
+      "source": "316dd51506bc71c9cfc3abd25b908f0659cc5df1868eec53b0fa5fb71b0220d4",
+      "export": "316dd51506bc71c9cfc3abd25b908f0659cc5df1868eec53b0fa5fb71b0220d4"
+    },
+    "assets/tutorial/notification-release.jpg": {
+      "source": "b6e16f892db5d894e726cd99a0a4e5bc2b353ca7f9478204f567689a7773c2f0",
+      "export": "b6e16f892db5d894e726cd99a0a4e5bc2b353ca7f9478204f567689a7773c2f0"
+    },
+    "assets/tutorial/notification-retry.jpg": {
+      "source": "7b00dab523ada2ffc3966fef90455f098165464a32c45f68f34638dcb17a9e8e",
+      "export": "7b00dab523ada2ffc3966fef90455f098165464a32c45f68f34638dcb17a9e8e"
+    },
+    "assets/tutorial/notification-truncated.jpg": {
+      "source": "833b7fdbcc5c4024cdb0a42225bd53aa88504280ce324150ce2031646ec8d5c9",
+      "export": "833b7fdbcc5c4024cdb0a42225bd53aa88504280ce324150ce2031646ec8d5c9"
+    },
+    "assets/tutorial/order-close.jpg": {
+      "source": "c8382b5c534f6ce931a1ddcb5b83511c1af62ccfcaaeffb3abf5ca72af31559c",
+      "export": "c8382b5c534f6ce931a1ddcb5b83511c1af62ccfcaaeffb3abf5ca72af31559c"
+    },
+    "assets/tutorial/order-notification.jpg": {
+      "source": "e908371b84902b18c4c43a7b871b1c0997808c5f281c67d6e10d05ab0e9588c0",
+      "export": "e908371b84902b18c4c43a7b871b1c0997808c5f281c67d6e10d05ab0e9588c0"
+    },
+    "assets/tutorial/order-success.jpg": {
+      "source": "9c31ebc91c3767f2fba38efad2caad957b1853e6978cf67b7f68d5b91121f58c",
+      "export": "9c31ebc91c3767f2fba38efad2caad957b1853e6978cf67b7f68d5b91121f58c"
+    },
+    "assets/tutorial/order-timeout.jpg": {
+      "source": "551d3716076d44efce375e0d7b491b6ee0417e3b0c0426577a320a7af21bb995",
+      "export": "551d3716076d44efce375e0d7b491b6ee0417e3b0c0426577a320a7af21bb995"
+    },
+    "assets/tutorial/plugins-list.jpg": {
+      "source": "6839ffad5589305e4a8d166f64dd6402f79fbd52e208e724694e4c18cc2ef964",
+      "export": "6839ffad5589305e4a8d166f64dd6402f79fbd52e208e724694e4c18cc2ef964"
+    },
+    "assets/tutorial/restore-orders.jpg": {
+      "source": "d8ba1b98d5e06e6abed3ceaea6b948962d5f5a86cc867f794126122b874033c9",
+      "export": "d8ba1b98d5e06e6abed3ceaea6b948962d5f5a86cc867f794126122b874033c9"
+    },
+    "assets/tutorial/runtime-doctor.jpg": {
+      "source": "5e227775ce3b28c49a0271960cecd35834a41f56e2ff1eabe9a2e321c4243af3",
+      "export": "5e227775ce3b28c49a0271960cecd35834a41f56e2ff1eabe9a2e321c4243af3"
+    },
+    "assets/tutorial/runtime-workers.jpg": {
+      "source": "14f8602045f5ca28930e37a33df4b528ad5c46ffc48ab5981895417b502eeb11",
+      "export": "14f8602045f5ca28930e37a33df4b528ad5c46ffc48ab5981895417b502eeb11"
+    },
+    "assets/tutorial/setup-helper.jpg": {
+      "source": "1f507633f6b745276ed759bf3220109609708955318edaaf6e0fa4846a1f3f7f",
+      "export": "1f507633f6b745276ed759bf3220109609708955318edaaf6e0fa4846a1f3f7f"
+    },
+    "assets/tutorial/shouqianba-fields.jpg": {
+      "source": "6caef05e5f7fedabca5ec2be5ce88877366c159e851cc7d469b75a8843600e23",
+      "export": "6caef05e5f7fedabca5ec2be5ce88877366c159e851cc7d469b75a8843600e23"
+    },
+    "assets/tutorial/wechat-plugin-settings.jpg": {
+      "source": "f0f3406dfaaf4bad0f7a232bea6bdfb921afda9ee4594c6083640b3710610a70",
+      "export": "f0f3406dfaaf4bad0f7a232bea6bdfb921afda9ee4594c6083640b3710610a70"
     },
     "examples/apache.conf.example": {
       "source": "1586e6ee1082ae0ebca8dc768c5990a0a15edb3ebc375e4462bbac81a22fe412",
@@ -69,6 +249,10 @@
       "source": "07164d953d6238a2a743fa7bb79d945ff26df23088097ac27aa1336fddaaa89b",
       "export": "07164d953d6238a2a743fa7bb79d945ff26df23088097ac27aa1336fddaaa89b"
     },
+    "examples/setup-helper.html": {
+      "source": "2b3ed1fec1cc5037dc4c3ece70edb7e139375475c0c889ffb7bfb3cd787135b7",
+      "export": "2b3ed1fec1cc5037dc4c3ece70edb7e139375475c0c889ffb7bfb3cd787135b7"
+    },
     "examples/supervisor.conf.example": {
       "source": "44c5cb045aa552c157b0d8da0c78e3cb4469fb4d6c772338a87174f98f6440db",
       "export": "63e34d54bbdba8585a210a490a54113cad08a90337934f54532258c45d26ff39"
@@ -78,20 +262,20 @@
       "export": "7bab918154f8ccfe55a5f263795474b667783568656fab00e0a36ded1ce040da"
     },
     "Home.md": {
-      "source": "b57bc45c3371ead275160bf63f8c7c5e6dfe0d199ae975825e44117b2571bb6c",
-      "export": "8c987e726eb8b1d4e53cec341d2c4eb1b0e3e0dd2021f858383679462dd376b1"
+      "source": "49c249cfa53ddf8e3db880686fe65711eb217597eeef2a1102e7686c30db5b94",
+      "export": "6cf2434a17a96c34d362a1e9e17e447a17f82202fe4d9d0d123f6589f8a8a729"
     },
     "Wiki-发布工具.md": {
-      "source": "3a0f88756862f5cfb6739b1afe4e727e15b6217e0466b6d22d61a408b6af001a",
-      "export": "d1c17d4618fc923d2eb7f434b34131eb18dbc4b3653adab0dda5a427b4462d67"
+      "source": "5ac039b514f5b7dc01772417687a9cb4231db51bbdb8b2363add15dff6f35b72",
+      "export": "3d74c90a0c4c31db673ef9650c9776e8ac2330e0d3f1c6a825f5812c71f8427f"
     },
     "tools/render-flows.php": {
       "source": "9ace3a08f2cef3465d1d529404f78b1c2c007564008fb31db59096de0dcb5807",
       "export": "9ace3a08f2cef3465d1d529404f78b1c2c007564008fb31db59096de0dcb5807"
     },
     "tools/wiki.py": {
-      "source": "b51d93dbf7024193cad08be28cf08a75ac9026d704512691c31f5a1557190204",
-      "export": "b51d93dbf7024193cad08be28cf08a75ac9026d704512691c31f5a1557190204"
+      "source": "7c018734a24708c1439892b00ee2547991e28b73b40e2a78d7ab64d83272f2e7",
+      "export": "7c018734a24708c1439892b00ee2547991e28b73b40e2a78d7ab64d83272f2e7"
     },
     "V1-01-开始阅读.md": {
       "source": "2e7d5872c10fbdb79005190728c912595bf0fd1a7b909c9cc8879ad907cb97b7",
@@ -102,56 +286,56 @@
       "export": "e38763102d48e3fce366cb95c622460117591aa555ce0f0508e9c414322b85e0"
     },
     "V1-03-安装与环境要求.md": {
-      "source": "bdd40be22ebe97405d31301175836c84d74b5bd4726ab8572d8df89b71c029a5",
-      "export": "fa160c88e770a8fde33a3638ef3d363664a0f7fe4fd6f32724eb83c8623fe8e8"
+      "source": "87d194da2f83996c612b5512d034c96c237ebde83d94f2d4e604872bca7bdcb7",
+      "export": "723a043561bc887faa9e1239fed026823dd18582ef31c6b4a1a31e273d8c6e9b"
     },
     "V1-04-完成第一笔收款.md": {
-      "source": "5d75ec28f5c3d5b0507623c50b42e1ba3d615fc97722d82b752814e15eafa1f3",
-      "export": "b9af76e7fb467d6981366fe42ba83ecfa6ff275a2cb70d03eddb30901ff536c4"
+      "source": "ef9bc41e04fa8e5cec84e78dbda778c71fd942dc7b24cbbc7edc01fe56658780",
+      "export": "8475b58daad034f46b2103bc624badf557e5e60f4df0e6b27478ca6fbd7304f0"
     },
     "V1-05-应用与接入凭证.md": {
-      "source": "0485c31e035a107978b8d8355e2559df6796e8cbc899f8d676640dced0746ce7",
-      "export": "50ced155782ef1305caa8621cb51c3353efd5a21890a93c18d9a334e748a8dd6"
+      "source": "26b25e0dc9864289efaccf916b00b78909988a94af60fcb2720aab4da54610c2",
+      "export": "4a3fb159d7ee17c362d4729b05f2a34115e627ae9b8ed47eaaa165e0a5d8f6fa"
     },
     "V1-06-收款通道与支付方式.md": {
-      "source": "05bf9102b75f2a56664619e4c6f26c65e1dc0cfcb61ebb623c72110edea9ef1a",
-      "export": "30e038540cbcfc7dc7f8cb4c8810b3f1f2df2bc989c72588e08089af6f96ebf2"
+      "source": "dd94269218f1bc4acc4f1fbc9140a6cf0ca51257344f1c688201c00fcfaf69e3",
+      "export": "3ce098475ba1200468034b452ae36205360b7cd91ea033781eb71bbac5f64fb2"
     },
     "V1-07-插件管理与配置约定.md": {
-      "source": "318b199936d69694e1cb5dc14a8818cda72cba36aa5dab3851408ba177e273a7",
-      "export": "7833b9a3ad53f41233f25958ce7b4676d9e3df5d3afbb3126db9e9d35377b966"
+      "source": "ae10aba04de4d05dff69c1e1140a228176d2f28993df880d8fa7e9de604b7b02",
+      "export": "01de5fa390b7f35ad570318c62fdddb7816a652431b06722255146dc61df4411"
     },
     "V1-08-默认路由与轮询策略.md": {
-      "source": "310c33fa64d4c1b158370a989e0747daccf1c713456689996139c8d7fdbf1f30",
-      "export": "ed0606654db4e2390a1931584a76eac5d0b0849c4c368a49af0054fb5b63eaba"
+      "source": "e4a665569edccd6a6b21f49a5e1e9a42b89b06eb6b2cbdd003a9c4f8f08391fb",
+      "export": "65c47caa4c1430a4027a45935ca41c2856b0866a892da4cafcb12454b4d95d80"
     },
     "V1-09-订单与到账流水.md": {
-      "source": "acdc8bc081795bcf504dc0819b97021874c967796e4c9d741a69c56b28b4986e",
-      "export": "6ee42ecc98a6a1bf109b383d1f14f6016247f87e55c7e701a61b2f5ffde5eeeb"
+      "source": "2401637670c81b9afabb5b534c999ae43674cc6ed9bcb19f0119fb792984fda0",
+      "export": "0728dd8151a950902774f2cc4856edc38bd14449561ad46e26ae98411e4edca9"
     },
     "V1-10-商户通知与人工处理.md": {
-      "source": "5d5a33a65506b308b8570b31d43d50332294689162aaabc89f4b6fffc23bd883",
-      "export": "6d012b200d472b812968841b1720d4204c54c361c05d3ad656cd3a8cd549f5b0"
+      "source": "c9033dae65fe7cec2dbb7155994c95e621dc1d574dde27f993656719c1a00299",
+      "export": "cbb3a690a9ed6ca07fd34575b94e47a4811b63cd56e47bbfa7379eb40af90849"
     },
     "V1-11-微信手机与PC监听.md": {
-      "source": "412661c6be30af226ad6a10d96e27d1efcf3e8589288c78310ecfc7d01eb0a86",
-      "export": "aa8ed1c85d2f88fae894fd673572f0c26ced13bf052bc960f9a56b220a873164"
+      "source": "45e5141f9d36c612a9fb5ed89a9a5323685e248084a12b25e6e7d29f6f4ab6e1",
+      "export": "0d6c65d8c8df3adb4a8fccec76db37b6739c667d024f9431f381ab1282f15d8f"
     },
     "V1-12-支付宝手机监听.md": {
-      "source": "22b2786a48c3b57edbabec7fe63ad1a0c47866cadd25528788ffa6d7ed89353b",
-      "export": "c5a87fb10640b69f4ad43318334c9e0b740f7459e462958bad669b78f2dad3a0"
+      "source": "1be8bab8ba2ea47c74f0f922d83902df3431e645e75205cdd300a292e4725452",
+      "export": "5ef39925d6ffd43b77696733388bd110d5bea2b6b4504c7c3be0b809a4015e39"
     },
     "V1-13-支付宝账单收款.md": {
-      "source": "c3230207f70f3befaabb626a1d8a37f13b7bacada9c66fb1c75432103193f258",
-      "export": "ded1cfa300a5ab4d04b4ca116807aebe6aa9e400cf51fcafa21af52998dcf018"
+      "source": "74458d5ba447c064ceada5e955d6d3022ba3e6c7e8e0d50a2b5713496cd2e409",
+      "export": "c3ad21615fd22227997d4b7849cdf5ac43a73405986f8fb30b341214a0573e88"
     },
     "V1-14-收钱吧码牌收款.md": {
-      "source": "f5991f36013b51b6d5eb6decc1f522ab5b34be2d5ec6cc482d484b24bc9e1f37",
-      "export": "943ae3fb1cb3d002dafb7affc13cee678c4958fe5686f7fe7df0903e4b883bc4"
+      "source": "cfffee422b9887aef6a445cc0308c621897f9826792253dc04ddd958849ea7c0",
+      "export": "b5d5dc84b41e1873ab033e166a80b690f0f5d0633ba3d7605cd67425b1e5bcd1"
     },
     "V1-15-业务网站接入.md": {
-      "source": "cde256e891b116ddc204c1bab9e71f146264073fbcea7789a2fd418a50c85762",
-      "export": "1c84f191d4940c3c62b3f60d1dbfec1095d822983b7f5e7a32b817fc85bb0276"
+      "source": "768a41e9dee4b0c005e16760c61ea0bd07dfe103711698a59b0c33ce407a4eb6",
+      "export": "f19fcb3b29c8e9b0a5a985cd71ec1b7b6ec67caa36415bb9dfc848b50f9eeab8"
     },
     "V1-16-易支付V1接口参考.md": {
       "source": "83345abc22b4850c2b8c21d6d07b2c6eff7ecfa85e1f85b388682965aada3ef2",
@@ -162,16 +346,16 @@
       "export": "16107cd0fa48c537019392fcba9b3cd69f44e52192c08dbf2351468f49227c92"
     },
     "V1-18-部署与后台任务.md": {
-      "source": "78a6723f886602a6df98c6d7d17fadc94d39364639c72cda53e142da688d22aa",
-      "export": "6e4bf76cc6b4ea2830e10b40396b364b54b6b8b2224fa0bd2104cf0e08b7c212"
+      "source": "f5ff30ad3963da00d3af29ded45a239184b2bb2c3aa8f9a9f8627630aa851721",
+      "export": "44f55c6b4587027dae24bd20ce7b9e121fc9d288102bca4d7798752a1ff96ecc"
     },
     "V1-19-备份恢复与域名迁移.md": {
-      "source": "03fae0efdd735b0ef461f22ba9809c07f3abef6c5df49bc0cc8d33820f937c5a",
-      "export": "03fae0efdd735b0ef461f22ba9809c07f3abef6c5df49bc0cc8d33820f937c5a"
+      "source": "f5bd4ed5b82f2aebd6640f6f1cb0c6f8719a3a3a776d266907ad7e00476d1640",
+      "export": "131d61f9bee68f01f3a0023a25132083b64af592326b74a1bced924226fb8432"
     },
     "V1-20-常见问题与运行排查.md": {
-      "source": "32ff6b6a8093784782bd9300a6afec4c0955c5ebc454df6dabeb2e948de29f18",
-      "export": "32ff6b6a8093784782bd9300a6afec4c0955c5ebc454df6dabeb2e948de29f18"
+      "source": "583ec98533fc6cf2ba4891970edceeeb2e64d6d5c726a9086299cd2a6d9c0d83",
+      "export": "e9ea5ce03f60db7df3979d6cef2f18b6adc2db5b7a1d68d729fc11cd3f1976cd"
     },
     "V1-21-开发环境与目录结构.md": {
       "source": "6ca73e63529432d0992d91b032f8940e70c4e642742e7711b714a0f040efed43",
@@ -204,6 +388,18 @@
     "V1-28-版本更新与文档维护.md": {
       "source": "69cbefea1bbf8307a3184076cd19896227b1325764d91bc69418ad4a6ce1a73f",
       "export": "16ad47a9cbe26f5f79976159ce7023e1edce902eefdc029b8b8b31bb4189495d"
+    },
+    "新手-准备资料与名词.md": {
+      "source": "105ba3dde572e0178151d6e021e58c9d081f3be6fecff611e1f5fc01a385b7dc",
+      "export": "df8df5060a25f087337949f7b7c3f22517f55eb64c5008085b8c36e8ede3982d"
+    },
+    "新手-复制命令助手.md": {
+      "source": "0d556f890f3cd848e17576c5b1633c4424205a3c2953a4a2947338c08802dd11",
+      "export": "f891a29b56470dda9236c51737e6c38eb113f76b2c24698c232589d0b31498ef"
+    },
+    "新手-宝塔建站准备.md": {
+      "source": "8c8bc05f249b932dcecd87cead7937ccc476c68ff430e409dba465f47778e305",
+      "export": "301c4cf568d9892562d79088d29f622ceba8ebf9aedbcc8bfe987703fa71f203"
     },
     "旧版-使用百问百答.md": {
       "source": "21fc94c7515490962c186ab590323b521998a7dfa74103215cb228219c007c27",
