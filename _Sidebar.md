@@ -9,7 +9,7 @@ ThinkPHP 重构版 · v1 分支
 - [复制命令助手](https://github.com/techhaha/mpay/wiki/%E6%96%B0%E6%89%8B-%E5%A4%8D%E5%88%B6%E5%91%BD%E4%BB%A4%E5%8A%A9%E6%89%8B)
 - [01 · 开始阅读](https://github.com/techhaha/mpay/wiki/V1-01-%E5%BC%80%E5%A7%8B%E9%98%85%E8%AF%BB)
 - [02 · 项目介绍与能力清单](https://github.com/techhaha/mpay/wiki/V1-02-%E9%A1%B9%E7%9B%AE%E4%BB%8B%E7%BB%8D%E4%B8%8E%E8%83%BD%E5%8A%9B%E6%B8%85%E5%8D%95)
-- [03 · 安装与环境要求](https://github.com/techhaha/mpay/wiki/V1-03-%E5%AE%89%E8%A3%85%E4%B8%8E%E7%8E%AF%E5%A2%83%E8%A6%81%E6%B1%82)
+- [03 · 网页安装与环境要求](https://github.com/techhaha/mpay/wiki/V1-03-%E5%AE%89%E8%A3%85%E4%B8%8E%E7%8E%AF%E5%A2%83%E8%A6%81%E6%B1%82)
 - [04 · 完成第一笔收款](https://github.com/techhaha/mpay/wiki/V1-04-%E5%AE%8C%E6%88%90%E7%AC%AC%E4%B8%80%E7%AC%94%E6%94%B6%E6%AC%BE)
 
 ## 日常管理
