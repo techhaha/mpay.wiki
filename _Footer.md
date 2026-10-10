@@ -1,0 +1,1 @@
+MPAY V1 · ThinkPHP 重构版 | [文档首页](https://github.com/techhaha/mpay/wiki/Home) | [版本与文档维护](https://github.com/techhaha/mpay/wiki/V1-28-%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0%E4%B8%8E%E6%96%87%E6%A1%A3%E7%BB%B4%E6%8A%A4)
