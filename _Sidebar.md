@@ -4,10 +4,10 @@ ThinkPHP 重构版 · v1 分支
 
 ## 开始使用
 
+- [01 · 新手上手路线](https://github.com/techhaha/mpay/wiki/V1-01-%E5%BC%80%E5%A7%8B%E9%98%85%E8%AF%BB)
 - [新手准备资料与名词](https://github.com/techhaha/mpay/wiki/%E6%96%B0%E6%89%8B-%E5%87%86%E5%A4%87%E8%B5%84%E6%96%99%E4%B8%8E%E5%90%8D%E8%AF%8D)
 - [宝塔建站准备](https://github.com/techhaha/mpay/wiki/%E6%96%B0%E6%89%8B-%E5%AE%9D%E5%A1%94%E5%BB%BA%E7%AB%99%E5%87%86%E5%A4%87)
 - [复制命令助手](https://github.com/techhaha/mpay/wiki/%E6%96%B0%E6%89%8B-%E5%A4%8D%E5%88%B6%E5%91%BD%E4%BB%A4%E5%8A%A9%E6%89%8B)
-- [01 · 开始阅读](https://github.com/techhaha/mpay/wiki/V1-01-%E5%BC%80%E5%A7%8B%E9%98%85%E8%AF%BB)
 - [02 · 项目介绍与能力清单](https://github.com/techhaha/mpay/wiki/V1-02-%E9%A1%B9%E7%9B%AE%E4%BB%8B%E7%BB%8D%E4%B8%8E%E8%83%BD%E5%8A%9B%E6%B8%85%E5%8D%95)
 - [03 · 网页安装与环境要求](https://github.com/techhaha/mpay/wiki/V1-03-%E5%AE%89%E8%A3%85%E4%B8%8E%E7%8E%AF%E5%A2%83%E8%A6%81%E6%B1%82)
 - [04 · 完成第一笔收款](https://github.com/techhaha/mpay/wiki/V1-04-%E5%AE%8C%E6%88%90%E7%AC%AC%E4%B8%80%E7%AC%94%E6%94%B6%E6%AC%BE)
@@ -20,6 +20,7 @@ ThinkPHP 重构版 · v1 分支
 - [08 · 默认路由与轮询策略](https://github.com/techhaha/mpay/wiki/V1-08-%E9%BB%98%E8%AE%A4%E8%B7%AF%E7%94%B1%E4%B8%8E%E8%BD%AE%E8%AF%A2%E7%AD%96%E7%95%A5)
 - [09 · 订单与到账流水](https://github.com/techhaha/mpay/wiki/V1-09-%E8%AE%A2%E5%8D%95%E4%B8%8E%E5%88%B0%E8%B4%A6%E6%B5%81%E6%B0%B4)
 - [10 · 商户通知与人工处理](https://github.com/techhaha/mpay/wiki/V1-10-%E5%95%86%E6%88%B7%E9%80%9A%E7%9F%A5%E4%B8%8E%E4%BA%BA%E5%B7%A5%E5%A4%84%E7%90%86)
+- [29 · 后台设置与日常检查](https://github.com/techhaha/mpay/wiki/V1-29-%E5%90%8E%E5%8F%B0%E8%AE%BE%E7%BD%AE%E4%B8%8E%E6%97%A5%E5%B8%B8%E6%A3%80%E6%9F%A5)
 
 ## 配置收款插件
 

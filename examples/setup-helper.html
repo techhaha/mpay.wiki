@@ -57,8 +57,8 @@ form.addEventListener('submit',event=>{
   ['网站运行目录','在网站设置中的“运行目录”选择 public；完整路径应与下面一致。',root+'/public'],
   ['检查命令行 PHP','在服务器终端执行，查看第一行 PHP 版本。',quote(php)+' -v'],
   ['检查 MPAY 环境','在服务器终端执行；阅读输出，不把命令退出当作实际收款通过。',quote(php)+' '+quote(root+'/think')+' system:doctor'],
-  ['任务一：流水采集','名称可填 MPAY 流水采集。把这一行粘贴到进程守护的启动命令；工作目录使用下面的程序目录。',quote(php)+' '+quote(root+'/think')+' payment:watch --max-seconds=3600'],
-  ['任务二：通知与维护','名称可填 MPAY 通知与维护。启动命令如下；与任务一分开添加，开启退出后自动重启。',quote(php)+' '+quote(root+'/think')+' payment:work --max-seconds=3600'],
+  ['任务一：流水采集','名称可填 MPAY 流水采集。命令默认持续运行；工作目录使用下面的程序目录，开启退出后自动重启。',quote(php)+' '+quote(root+'/think')+' payment:watch'],
+  ['任务二：通知与维护','名称可填 MPAY 通知与维护。命令默认持续运行；与任务一分开添加，开启退出后自动重启。',quote(php)+' '+quote(root+'/think')+' payment:work'],
   ['两个任务的工作目录','粘贴到进程守护的运行目录／工作目录字段。',root]
  ];
  const container=document.querySelector('#blocks');container.replaceChildren();
