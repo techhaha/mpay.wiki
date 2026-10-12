@@ -15,6 +15,7 @@
 | 第一次使用，不知道先做什么 | [新手上手路线](https://github.com/techhaha/mpay/wiki/V1-01-%E5%BC%80%E5%A7%8B%E9%98%85%E8%AF%BB) |
 | 网站和空数据库已准备好 | [网页安装四步](https://github.com/techhaha/mpay/wiki/V1-03-%E5%AE%89%E8%A3%85%E4%B8%8E%E7%8E%AF%E5%A2%83%E8%A6%81%E6%B1%82) |
 | 已安装，想接入自己的商城 | [应用与凭证](https://github.com/techhaha/mpay/wiki/V1-05-%E5%BA%94%E7%94%A8%E4%B8%8E%E6%8E%A5%E5%85%A5%E5%87%AD%E8%AF%81) → [业务网站接入](https://github.com/techhaha/mpay/wiki/V1-15-%E4%B8%9A%E5%8A%A1%E7%BD%91%E7%AB%99%E6%8E%A5%E5%85%A5) |
+| 已配置通道，想先试一笔付款 | [收款配置 → 更多 → 测试](https://github.com/techhaha/mpay/wiki/V1-06-%E6%94%B6%E6%AC%BE%E9%80%9A%E9%81%93%E4%B8%8E%E6%94%AF%E4%BB%98%E6%96%B9%E5%BC%8F#快速测试当前通道) |
 | 已经收款，商城没有更新 | [查看商户通知](https://github.com/techhaha/mpay/wiki/V1-10-%E5%95%86%E6%88%B7%E9%80%9A%E7%9F%A5%E4%B8%8E%E4%BA%BA%E5%B7%A5%E5%A4%84%E7%90%86) → [按现象排查](https://github.com/techhaha/mpay/wiki/V1-20-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%8E%92%E6%9F%A5) |
 | 配置后台任务，不知道路径怎么填 | [路径与命令填写](https://github.com/techhaha/mpay/wiki/V1-18-%E9%83%A8%E7%BD%B2%E4%B8%8E%E5%90%8E%E5%8F%B0%E4%BB%BB%E5%8A%A1#准备命令中的路径) |
 | 修改系统设置、账户密码或查看统计 | [后台设置与日常检查](https://github.com/techhaha/mpay/wiki/V1-29-%E5%90%8E%E5%8F%B0%E8%AE%BE%E7%BD%AE%E4%B8%8E%E6%97%A5%E5%B8%B8%E6%A3%80%E6%9F%A5) |
@@ -77,7 +78,7 @@
 
 ## 版本与反馈
 
-- [Gitee 代码仓库](https://gitee.com/technical-laohu/mpay) · [GitHub 代码仓库](https://github.com/techhaha/mpay)
+- [Gitee V1 源码](https://gitee.com/technical-laohu/mpay/tree/v1/) · [GitHub V1 源码](https://github.com/techhaha/mpay/tree/v1)
 - [Gitee 问题反馈](https://gitee.com/technical-laohu/mpay/issues) · [GitHub 问题反馈](https://github.com/techhaha/mpay/issues)
 - [旧版使用百问百答](https://github.com/techhaha/mpay/wiki/%E6%97%A7%E7%89%88-%E4%BD%BF%E7%94%A8%E7%99%BE%E9%97%AE%E7%99%BE%E7%AD%94)：原文归档，仅供旧版安装查阅。
 
