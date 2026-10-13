@@ -75,6 +75,7 @@
 - [26 · 前端组件与主题](https://github.com/techhaha/mpay/wiki/V1-26-%E5%89%8D%E7%AB%AF%E7%BB%84%E4%BB%B6%E4%B8%8E%E4%B8%BB%E9%A2%98)
 - [27 · 数据库表与字段字典](https://github.com/techhaha/mpay/wiki/V1-27-%E6%95%B0%E6%8D%AE%E5%BA%93%E8%A1%A8%E4%B8%8E%E5%AD%97%E6%AE%B5%E5%AD%97%E5%85%B8)
 - [28 · 版本更新与文档维护](https://github.com/techhaha/mpay/wiki/V1-28-%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0%E4%B8%8E%E6%96%87%E6%A1%A3%E7%BB%B4%E6%8A%A4)
+- [30 · 收银台页面与扩展](https://github.com/techhaha/mpay/wiki/V1-30-%E6%94%B6%E9%93%B6%E5%8F%B0%E9%A1%B5%E9%9D%A2%E4%B8%8E%E6%89%A9%E5%B1%95)
 
 ## 版本与反馈
 
