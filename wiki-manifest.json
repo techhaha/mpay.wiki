@@ -294,8 +294,8 @@
       "export": "1586e6ee1082ae0ebca8dc768c5990a0a15edb3ebc375e4462bbac81a22fe412"
     },
     "examples/baota-nginx-rewrite.conf.example": {
-      "source": "5e7799d6b02f7b284221fcb8a4b4d81f0dc9d13b32f8c084a53176752977365a",
-      "export": "5e7799d6b02f7b284221fcb8a4b4d81f0dc9d13b32f8c084a53176752977365a"
+      "source": "129f776febeb2e3d856ee30e24dcabb16a863719c6889105e3e4a193c32f52e1",
+      "export": "129f776febeb2e3d856ee30e24dcabb16a863719c6889105e3e4a193c32f52e1"
     },
     "examples/epay-sign.php": {
       "source": "dbe776926a259c421fc16b63e56fc2a8ab528e0f2c8d643827886e684e29ecee",
@@ -306,8 +306,8 @@
       "export": "4f83eecdb131ec1f5f974432634ba1d88ff18bc3754311dd5c066f16db565ac6"
     },
     "examples/install-README.md": {
-      "source": "a3c33736c68f395804d1ed6ed08ac7b41aa38af288273e5e00bd845a39cce9a6",
-      "export": "8b88841ebfc04ba47edba28d862bcc0e206d443f6e0cbaa36d4f27acf851b599"
+      "source": "5e0ccdbab0b4ac2e0d28d7d497525b4efd7f0e8c6b159b8dccec900460e68a91",
+      "export": "524367b94450880381e73487c6764802bdd22e5188b0f674738ce5ac13c5a802"
     },
     "examples/mpay-v1@.service.example": {
       "source": "206b6535355694cf79c7d94682d7265031996e370e869652151132ee078e7255",
@@ -414,8 +414,8 @@
       "export": "ab0961003f898060f4f50392da0ebaff15ecc3d340477f1c2451e681db240a09"
     },
     "V1-18-部署与后台任务.md": {
-      "source": "4f6998b792a451ba483ae9457e4b83ccbb1ae23e702a38a54b22349085eecdf9",
-      "export": "007fb91dd46f2ae5d22318f669ac98d244a837fb4e7b4825dd561207f392dc7f"
+      "source": "02aaf057214c2cca2e34201b9c449bdc9893f1a292832f09fd742bcb0844e858",
+      "export": "80a01a0b7b58b932bda5a5ba4a08225d0a03609e11c5196ceb917bded2058f1f"
     },
     "V1-19-备份恢复与域名迁移.md": {
       "source": "d57fb10ca2fe91e21a13eef9455c1f28f7f9f3e4e1a356a737d5b60c1d65e3f7",
@@ -470,8 +470,8 @@
       "export": "f0eb4c374068c242e5327d3d05f9e604926aaa1a92d3d0407ad21603e4f3798e"
     },
     "新手-宝塔建站准备.md": {
-      "source": "f21f4d9aa4809ee4f94b8a4070f85d50008b570739c61bc23ae1fbeeb6ef12bf",
-      "export": "958b3b7fbf32cb85a6f4c2e1248882143c795a907bd173f718bc7fae415aa3d4"
+      "source": "448de8217f637ed95b23fe45722838932050a3dfb3146f21323ecf832428737b",
+      "export": "d22dfe72317f22eb5c46e7101b0cd0e7817fb7daa61b1eb06ab0f538618d1ac9"
     },
     "旧版-使用百问百答.md": {
       "source": "21fc94c7515490962c186ab590323b521998a7dfa74103215cb228219c007c27",
