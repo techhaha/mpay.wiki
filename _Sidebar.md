@@ -39,6 +39,7 @@ ThinkPHP 重构版 · v1 分支
 - [18 · 部署与后台任务](https://github.com/techhaha/mpay/wiki/V1-18-%E9%83%A8%E7%BD%B2%E4%B8%8E%E5%90%8E%E5%8F%B0%E4%BB%BB%E5%8A%A1)
 - [19 · 备份恢复与域名迁移](https://github.com/techhaha/mpay/wiki/V1-19-%E5%A4%87%E4%BB%BD%E6%81%A2%E5%A4%8D%E4%B8%8E%E5%9F%9F%E5%90%8D%E8%BF%81%E7%A7%BB)
 - [20 · 常见问题与运行排查](https://github.com/techhaha/mpay/wiki/V1-20-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%8E%92%E6%9F%A5)
+- [31 · 登录验证码与请求限流](https://github.com/techhaha/mpay/wiki/V1-31-%E7%99%BB%E5%BD%95%E9%AA%8C%E8%AF%81%E7%A0%81%E4%B8%8E%E8%AF%B7%E6%B1%82%E9%99%90%E6%B5%81)
 
 ## 开发与扩展
 

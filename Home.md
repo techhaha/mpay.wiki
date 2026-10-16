@@ -19,6 +19,7 @@
 | 已经收款，商城没有更新 | [查看商户通知](https://github.com/techhaha/mpay/wiki/V1-10-%E5%95%86%E6%88%B7%E9%80%9A%E7%9F%A5%E4%B8%8E%E4%BA%BA%E5%B7%A5%E5%A4%84%E7%90%86) → [按现象排查](https://github.com/techhaha/mpay/wiki/V1-20-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%8E%92%E6%9F%A5) |
 | 配置后台任务，不知道路径怎么填 | [路径与命令填写](https://github.com/techhaha/mpay/wiki/V1-18-%E9%83%A8%E7%BD%B2%E4%B8%8E%E5%90%8E%E5%8F%B0%E4%BB%BB%E5%8A%A1#准备命令中的路径) |
 | 修改系统设置、账户密码或查看统计 | [后台设置与日常检查](https://github.com/techhaha/mpay/wiki/V1-29-%E5%90%8E%E5%8F%B0%E8%AE%BE%E7%BD%AE%E4%B8%8E%E6%97%A5%E5%B8%B8%E6%A3%80%E6%9F%A5) |
+| 验证码失效，或提示请求过于频繁 | [登录验证码与请求限流](https://github.com/techhaha/mpay/wiki/V1-31-%E7%99%BB%E5%BD%95%E9%AA%8C%E8%AF%81%E7%A0%81%E4%B8%8E%E8%AF%B7%E6%B1%82%E9%99%90%E6%B5%81) |
 | 想开发接口或插件 | [开发入口](https://github.com/techhaha/mpay/wiki/V1-21-%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E4%B8%8E%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84) |
 
 安装会创建默认应用和默认轮询组。新增并启用通道后，即可使用默认收款路由，不需要先配置复杂的通道分组。
@@ -43,6 +44,7 @@
 - [09 · 订单与到账流水](https://github.com/techhaha/mpay/wiki/V1-09-%E8%AE%A2%E5%8D%95%E4%B8%8E%E5%88%B0%E8%B4%A6%E6%B5%81%E6%B0%B4)
 - [10 · 商户通知与人工处理](https://github.com/techhaha/mpay/wiki/V1-10-%E5%95%86%E6%88%B7%E9%80%9A%E7%9F%A5%E4%B8%8E%E4%BA%BA%E5%B7%A5%E5%A4%84%E7%90%86)
 - [29 · 后台设置与日常检查](https://github.com/techhaha/mpay/wiki/V1-29-%E5%90%8E%E5%8F%B0%E8%AE%BE%E7%BD%AE%E4%B8%8E%E6%97%A5%E5%B8%B8%E6%A3%80%E6%9F%A5)
+- [31 · 登录验证码与请求限流](https://github.com/techhaha/mpay/wiki/V1-31-%E7%99%BB%E5%BD%95%E9%AA%8C%E8%AF%81%E7%A0%81%E4%B8%8E%E8%AF%B7%E6%B1%82%E9%99%90%E6%B5%81)
 
 ## 配置收款插件
 
