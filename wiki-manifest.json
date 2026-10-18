@@ -6,8 +6,8 @@
       "export": "8ada7c70333e188236017ff0e88e56242b895ad8c3e5b9750e7906e219cd5155"
     },
     "_Sidebar.md": {
-      "source": "fc7507f33dfedfd311751a5c3d18223ca766a11b2aedb18581c747a64e6658f0",
-      "export": "72591f986ff018530939504d273a0bda818c1d33fdf779ba7e304d635a858b29"
+      "source": "56f02ba69a17d77503cc8af38ed368fa89a72bc3b594890f995b4dd333a405c0",
+      "export": "1ec411fddfe030fa65ddd446b5a7678710399adc681fe677169a58542be11524"
     },
     "assets/application-routes.jpg": {
       "source": "19e090cfd1e064a6438afe67e1fe1a5e939b88d6bf424430584b3c3736db0c25",
@@ -330,8 +330,8 @@
       "export": "7bab918154f8ccfe55a5f263795474b667783568656fab00e0a36ded1ce040da"
     },
     "Home.md": {
-      "source": "f73b6dfee0009bda372fcd19184b4cbd9b5077fe8165f1d964abda80dd543a8b",
-      "export": "8e7d5f1fb2ac4a508e75071a70635c7116427c8c330e85066401fb29e77a2afd"
+      "source": "010f6a3655d77ac6e1ab1b52b834ebb9aa15faac0ea32add41c361bf25d4bcfa",
+      "export": "3b540af7aa2a250e9122b20017c2fb4cdcc741b05bf6cbdb7196a154534ce327"
     },
     "Wiki-发布工具.md": {
       "source": "a8a0fc625bc4968ae9429bbb0bd36380df176f9b7b1c27fea42ad012a5eea32a",
@@ -382,8 +382,8 @@
       "export": "d5145faca3d75a5c207375d7b7a1f6dcf3e6c0b91583268c3041bff1b41d64be"
     },
     "V1-10-商户通知与人工处理.md": {
-      "source": "9c25a4ff8f7e8572b02fcd3f68c9787f14b20f3e7909eb7a775b890da18f3b79",
-      "export": "f10b2a74c3cde90f218c6e422b32d22f4f173a494dea5f135a97d8fdffc2918d"
+      "source": "db44413485259775ff7631891e3d974cbd94da5a33a937d8bdab46e8d8930a3c",
+      "export": "a2860c3e5301c725803b6fc1ee401abb66d9b2ffe75b4fefde05a628242d8484"
     },
     "V1-11-微信手机与PC监听.md": {
       "source": "1a61e83a71f40c038338dad5f513bebcaa64428f1259dd6e21af34a6438b936a",
@@ -422,16 +422,16 @@
       "export": "07a9f0f1df28b4bedadb5b745b12aa642bf97a86e6651be0af0ce15bd6132509"
     },
     "V1-20-常见问题与运行排查.md": {
-      "source": "211792eeb2b33c2ea1db07dda6c78e536089ddb8e8aa103154b7d483617dc229",
-      "export": "164268e0db32aee0bab4ef719dac9aa8c210c014cc5ee22b989c622d9f466417"
+      "source": "ba6488f22d50bad03f5340ea79f8606685d60924c5c3c2225f13af45ecfb10f0",
+      "export": "bfc16e857f86dd3beadf5c98d9e4570c0645bf16522d4b0d5b86d7301dd7bec5"
     },
     "V1-21-开发环境与目录结构.md": {
-      "source": "0045e4d789db907a69fd84fa76f7ec2f0c34a5c15dd6113b68cee4b5bb9e1e38",
-      "export": "8c9d6acbbe1be839fa13d325bd210093ffb059030a2a6665d5399366eb3733ea"
+      "source": "e30c8220f41e663b2618998ddba04ccfd0fd7b1b7161c22f93ec0fb07b2c34f7",
+      "export": "2dfc284fbee73b6d2467213bf77b08a82e4f7016771b918a99b43c30264b85b6"
     },
     "V1-22-支付链路与数据约定.md": {
-      "source": "b05d01dd6f9d7f868eab314bb203be4f09deff8b1825ebfede5cae785cd21e72",
-      "export": "1f4f42afdda2ded75a2d134ebe8f122908515d2488e573b845bbfe27f342153b"
+      "source": "6f3d485a7d289c872528734e32d8571c1b7234b86409e18fc23669cf47682b15",
+      "export": "b3aea25a3ccd8f444f8bf1c16f4cc3ac1725472969288e5a99bd4e323a360365"
     },
     "V1-23-支付插件开发.md": {
       "source": "b02bbb7018b24969ac943a7c8bfc61759b93378e00dc0b3bca50d44e91802a1b",
@@ -454,8 +454,8 @@
       "export": "15709335296fa33b902481ce16c7169e7565384a8489bbd0a09e739bef3cb5f6"
     },
     "V1-28-版本更新与文档维护.md": {
-      "source": "c0a27f70d19ad1bb6cacd212315ccb6d710fbeb8425dcf3fd3f91c7f4c37ec18",
-      "export": "7be0366951c23d8944b639629dedc94e42cd3e30870e29cfe726ed2ed26bde6a"
+      "source": "d579fc1c0b196874171423a14d43b873c9cac3748983a861846fca44ffb2dd26",
+      "export": "6040d2a5ed1678b5840cf9249f083381d85a28d7a1a75571a241bbcdde5d33f6"
     },
     "V1-29-后台设置与日常检查.md": {
       "source": "cf98740a94d021b942f9da43546436885fc6ffa6870ace81c21b2834a1272518",
@@ -468,6 +468,10 @@
     "V1-31-登录验证码与请求限流.md": {
       "source": "f22aeec54c02f3fcbf0f65294882ac01656e0925622c48b954aa77500d970897",
       "export": "517eff7d07f5dd1232b85207fa46fce5c61acb4eeb841a7c5251e6db82746ea9"
+    },
+    "V1-32-业务边界与回归验收.md": {
+      "source": "a40137a3e05126bc813d96cd8015cf637720a643228a2f87ef152958b118d195",
+      "export": "f6deac82bb84a73107f1beaf6a7874de379ef6a370694ee260f42060b1fa9459"
     },
     "新手-准备资料与名词.md": {
       "source": "26ebadb38387c75e2b6a53612298358b2282efd673bcab74e5867b0e377f1ce5",
