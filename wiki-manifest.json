@@ -382,8 +382,8 @@
       "export": "d5145faca3d75a5c207375d7b7a1f6dcf3e6c0b91583268c3041bff1b41d64be"
     },
     "V1-10-商户通知与人工处理.md": {
-      "source": "982612e358f5e37541e2db655fd055531342903005497c0c2749d4a228a6888b",
-      "export": "8490a93e37416dc8d888079cff761cd7b26fb231a6465e03201ac65ddecfc976"
+      "source": "9c25a4ff8f7e8572b02fcd3f68c9787f14b20f3e7909eb7a775b890da18f3b79",
+      "export": "f10b2a74c3cde90f218c6e422b32d22f4f173a494dea5f135a97d8fdffc2918d"
     },
     "V1-11-微信手机与PC监听.md": {
       "source": "1a61e83a71f40c038338dad5f513bebcaa64428f1259dd6e21af34a6438b936a",
@@ -430,8 +430,8 @@
       "export": "8c9d6acbbe1be839fa13d325bd210093ffb059030a2a6665d5399366eb3733ea"
     },
     "V1-22-支付链路与数据约定.md": {
-      "source": "2bd78c845bdec1707c8c2253d9599d488157ac9a3d5e00cef51c9f9d2e02246a",
-      "export": "0637f166e38f7c7876abc20ccd2fd7bb0ac6725e9e989e34e83de45670dd5072"
+      "source": "b05d01dd6f9d7f868eab314bb203be4f09deff8b1825ebfede5cae785cd21e72",
+      "export": "1f4f42afdda2ded75a2d134ebe8f122908515d2488e573b845bbfe27f342153b"
     },
     "V1-23-支付插件开发.md": {
       "source": "b02bbb7018b24969ac943a7c8bfc61759b93378e00dc0b3bca50d44e91802a1b",
@@ -442,20 +442,20 @@
       "export": "dbf5e68094540567b4d53d12aef7deec10792a2fb848fdadbfc76ab8d90f7b35"
     },
     "V1-25-主动采集与会话协作.md": {
-      "source": "eb73fb6877668f551276cd3bf761cf142b4f9d237502db9de0895ac9a525266b",
-      "export": "b192f78d9e969b40d3e1c7d5d06a5ca5a28c1c4121396d9818fb256c3adf1897"
+      "source": "54051167855c9f686e1c25dfdd8e512d71f32015437ea77eb039f64cebd41504",
+      "export": "1e1817144d654d8a470ea31d47782e04b0d0b258d1183c010a1920bff46970bf"
     },
     "V1-26-前端组件与主题.md": {
       "source": "1572fe671db799d0419f601c697941410bcaaea0bc77df2c1bd4fdfd06e23442",
       "export": "1572fe671db799d0419f601c697941410bcaaea0bc77df2c1bd4fdfd06e23442"
     },
     "V1-27-数据库表与字段字典.md": {
-      "source": "b55a9a45d82282308a937d7cc6eee55738629db344dc898b7024e9179d892bf8",
-      "export": "0aaa2b266753b48934d6a0e80ceb533dd313dafec3713db53def527f215622ee"
+      "source": "61d704244677c4105abe86c92105652915c8b7d0e81a5d298367fc55fb0cae57",
+      "export": "15709335296fa33b902481ce16c7169e7565384a8489bbd0a09e739bef3cb5f6"
     },
     "V1-28-版本更新与文档维护.md": {
-      "source": "83e135b86a83c26b3d9f2e2775d114edbebf31e88b8aca711422427c1a71d4be",
-      "export": "e2745aa8ed53fb2fa45afbc33c56a259765f5f9de4247be0db0c6e9d5b712a6d"
+      "source": "c0a27f70d19ad1bb6cacd212315ccb6d710fbeb8425dcf3fd3f91c7f4c37ec18",
+      "export": "7be0366951c23d8944b639629dedc94e42cd3e30870e29cfe726ed2ed26bde6a"
     },
     "V1-29-后台设置与日常检查.md": {
       "source": "cf98740a94d021b942f9da43546436885fc6ffa6870ace81c21b2834a1272518",
