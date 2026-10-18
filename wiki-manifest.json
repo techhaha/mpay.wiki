@@ -426,24 +426,24 @@
       "export": "164268e0db32aee0bab4ef719dac9aa8c210c014cc5ee22b989c622d9f466417"
     },
     "V1-21-开发环境与目录结构.md": {
-      "source": "e9b9e32bc026cf1a4a0c51d4f4ebd21b53eaf75e7baf8665dfb1168c934fcb4b",
-      "export": "a2415321fab7ec18608cf8798d8460dedc430e351655ff57e2e162cd2dd330ce"
+      "source": "0045e4d789db907a69fd84fa76f7ec2f0c34a5c15dd6113b68cee4b5bb9e1e38",
+      "export": "8c9d6acbbe1be839fa13d325bd210093ffb059030a2a6665d5399366eb3733ea"
     },
     "V1-22-支付链路与数据约定.md": {
-      "source": "7cb70169edf73d420dfbfb420a4017fe383fbc0fb3453790f512f796ba1b8847",
-      "export": "657c877d208d6ab5c0e30fc6a04b58c2fd43a69d2c56de0380c88a14b2d3d5f9"
+      "source": "181580942aa55a73fee42d1f58d4413b771015d0a919b9ad6041f2a66d785920",
+      "export": "4a150b4e7c50c619e87040ee02a0e2972d056c26d1d1c9ea287b92cbc4331b47"
     },
     "V1-23-支付插件开发.md": {
-      "source": "20ac7ade9ee06d7c21ea9d55263dcfb83cb454668129fa036de22990dbdc2a02",
-      "export": "2aacd1cf9cacd64c0726bba48294d0a13567a031010c0e3254531711a5f0f82a"
+      "source": "e3d0e48e2a1ba342782fac9d58d511fa29f024f1c05b2bd6484cb9646b25da66",
+      "export": "977afcd1dfe3c2a962e755f1d50f6773b7c5e896ffaaa1197aec0d9dcaccd659"
     },
     "V1-24-config-schema字段规则.md": {
       "source": "27ea389ea37a45f837f5efa983307f6d4eec9c09512c7ed818bb998f9a8d55d4",
       "export": "dbf5e68094540567b4d53d12aef7deec10792a2fb848fdadbfc76ab8d90f7b35"
     },
     "V1-25-主动采集与会话协作.md": {
-      "source": "c35222365d3c65ef13f6b0412b7986eb38e084c4ff69ee05db72da31555d1d42",
-      "export": "8396c2766efa306451576556a7d2d6756134abdcc46b39ac4c433fdbcdf6aa34"
+      "source": "5ba366d23429b48468dc02280464c91ca445e1be3a02fd67b17fffe3f7a89611",
+      "export": "dc2d98537323ec8f2ef63d9ad1eb52133b2f54ba040f99ee81cea9b72e0edd2b"
     },
     "V1-26-前端组件与主题.md": {
       "source": "1572fe671db799d0419f601c697941410bcaaea0bc77df2c1bd4fdfd06e23442",
