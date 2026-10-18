@@ -366,8 +366,8 @@
       "export": "00d4561be298d2b49547cda45c236b5d5c9cc238e4559106cbcbcdb9f8208175"
     },
     "V1-06-收款通道与支付方式.md": {
-      "source": "0b1efc2f78cfd59c30655a5163f21b337141b88d11beb29ff3d0b549dd1a5e3b",
-      "export": "e8e77a2da676121eaf7e5ceead867d174adcf9918973f5048914f9fca2ffafc0"
+      "source": "d09d21cd6a0d12637ea721f6e4b7971ae513e9e0564d255db26e0d90c7556438",
+      "export": "80fc6d30a54d10ab8bc6de68a82265578ea9ae570ef9c4a58da20bc50fa03779"
     },
     "V1-07-插件管理与配置约定.md": {
       "source": "c7eb2ae3b90555e41433869810d51165207ef076faaeb72127738c394762c86d",
@@ -378,12 +378,12 @@
       "export": "65c47caa4c1430a4027a45935ca41c2856b0866a892da4cafcb12454b4d95d80"
     },
     "V1-09-订单与到账流水.md": {
-      "source": "a9860a7555c4311b256413b7b3a3fb934fa99156ed657814ab8e53a9fd774f03",
-      "export": "035c5d56c12867de9e1deb1b4a0168d65130fc4076be391205cb13e52ec74bd6"
+      "source": "5cc8dfd7ab50a1a203c7e5f2fb82f1bccf9b04beb95bb15ab95b63b14409506e",
+      "export": "0ecc2e974c8417441db161fedb30d367d265d49877c2d5ba65d6442e3130bc2f"
     },
     "V1-10-商户通知与人工处理.md": {
-      "source": "a54849019f41c78a954bd3e382e9d5dd8a1e6ca6ce10cc8659b8198bd6fb5be2",
-      "export": "f2ae402501d8e1087fd2b6fd0ede518f6f1fc6a6ecbf3e908bc704ebaa292b29"
+      "source": "982612e358f5e37541e2db655fd055531342903005497c0c2749d4a228a6888b",
+      "export": "8490a93e37416dc8d888079cff761cd7b26fb231a6465e03201ac65ddecfc976"
     },
     "V1-11-微信手机与PC监听.md": {
       "source": "1a61e83a71f40c038338dad5f513bebcaa64428f1259dd6e21af34a6438b936a",
@@ -430,8 +430,8 @@
       "export": "8c9d6acbbe1be839fa13d325bd210093ffb059030a2a6665d5399366eb3733ea"
     },
     "V1-22-支付链路与数据约定.md": {
-      "source": "181580942aa55a73fee42d1f58d4413b771015d0a919b9ad6041f2a66d785920",
-      "export": "4a150b4e7c50c619e87040ee02a0e2972d056c26d1d1c9ea287b92cbc4331b47"
+      "source": "e04ec27668eb25ae3c6549120f4d56d0707d862508bf8a234153c70846db4334",
+      "export": "a3a1a01c6d98c78b13a2a83a19ee87f53891133a2b1ea0186eeba4ae0b8b92f1"
     },
     "V1-23-支付插件开发.md": {
       "source": "e3d0e48e2a1ba342782fac9d58d511fa29f024f1c05b2bd6484cb9646b25da66",
@@ -450,8 +450,8 @@
       "export": "1572fe671db799d0419f601c697941410bcaaea0bc77df2c1bd4fdfd06e23442"
     },
     "V1-27-数据库表与字段字典.md": {
-      "source": "087191c69a6211e42f690abf7c956c4f1b1d905b3451a27490e4d0b82903d063",
-      "export": "62e99a2842aab987c6dae67b5cc49351511dfca10f0444a76618ae8eecabd026"
+      "source": "b3f28a02daa52c4187ccf1aee6655bb2e7f676d10c134fa5ff09d7b26b024739",
+      "export": "57c464f9c006a230589439a212d98afc8e5af528e3b9b3c4880c4fbd1c04d6db"
     },
     "V1-28-版本更新与文档维护.md": {
       "source": "1eca5ad2620d4afb14240c2f179e7b353fe5dad5fc4643c8e8464edc4cc5ef99",
