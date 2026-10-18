@@ -370,8 +370,8 @@
       "export": "80fc6d30a54d10ab8bc6de68a82265578ea9ae570ef9c4a58da20bc50fa03779"
     },
     "V1-07-插件管理与配置约定.md": {
-      "source": "c7eb2ae3b90555e41433869810d51165207ef076faaeb72127738c394762c86d",
-      "export": "0e8327c617a3872e575aa9db7ae74af352d2002d42beca9ebb6bce25c07e75ca"
+      "source": "5a9981fc12e99b4fcd9fbed87f2c0dce04ca06c68e25f6b8258a3de39d51c4da",
+      "export": "001655d972eecdb78312e6cd3cecee2afd31ae81c9a575d6ea5d57b28691942f"
     },
     "V1-08-默认路由与轮询策略.md": {
       "source": "e4a665569edccd6a6b21f49a5e1e9a42b89b06eb6b2cbdd003a9c4f8f08391fb",
@@ -430,12 +430,12 @@
       "export": "8c9d6acbbe1be839fa13d325bd210093ffb059030a2a6665d5399366eb3733ea"
     },
     "V1-22-支付链路与数据约定.md": {
-      "source": "74a3f639246324fe5e734c49d111990980e53bfb7236bf9d29f47127541bc34d",
-      "export": "68e6d2bc14f22da0607cf51ff886dbfe22902d28120da20ca46f8e516318f8df"
+      "source": "2bd78c845bdec1707c8c2253d9599d488157ac9a3d5e00cef51c9f9d2e02246a",
+      "export": "0637f166e38f7c7876abc20ccd2fd7bb0ac6725e9e989e34e83de45670dd5072"
     },
     "V1-23-支付插件开发.md": {
-      "source": "0505ec0d04ad92c8fb3a4cdde257994c482ef67e07b48786d6bf8ae349b0f11c",
-      "export": "49cc087d40a5a4155114853dc49eba733c08d7c6dc24dfdb9a777bd7a38f78a1"
+      "source": "b02bbb7018b24969ac943a7c8bfc61759b93378e00dc0b3bca50d44e91802a1b",
+      "export": "790c2a476bc7cc15493336fdc1d00d11ea2e74acbd036fd008f806f8f45ca76e"
     },
     "V1-24-config-schema字段规则.md": {
       "source": "27ea389ea37a45f837f5efa983307f6d4eec9c09512c7ed818bb998f9a8d55d4",
@@ -454,8 +454,8 @@
       "export": "0aaa2b266753b48934d6a0e80ceb533dd313dafec3713db53def527f215622ee"
     },
     "V1-28-版本更新与文档维护.md": {
-      "source": "0640ac86e13a06680d0ee6f4d38699df5a57aa93520d960099b49ba3497d928e",
-      "export": "82b815d1aaea14f95d549cd7653347d3b50f75f1afb4152beeac81faea1a8a48"
+      "source": "83e135b86a83c26b3d9f2e2775d114edbebf31e88b8aca711422427c1a71d4be",
+      "export": "e2745aa8ed53fb2fa45afbc33c56a259765f5f9de4247be0db0c6e9d5b712a6d"
     },
     "V1-29-后台设置与日常检查.md": {
       "source": "cf98740a94d021b942f9da43546436885fc6ffa6870ace81c21b2834a1272518",
