@@ -446,8 +446,8 @@
       "export": "c8192c06e463f0702973996251d53a68dc72b786ac43765196a4865dca21cbb6"
     },
     "V1-23-支付插件开发.md": {
-      "source": "64b8a6e09415ddd42a4d602ad63859d81a409a6427ad0749567197a69ac756b8",
-      "export": "4526f0b7e80654527cbae2a2b4bbf74673b939905a5467696ec45a76121adf4a"
+      "source": "69c096443a098aef2b2061152c9b0e697a9efd7376d24c90ec0a94725756128c",
+      "export": "773e836c742c267a4afe9f3f68ce89e6f7a3872dfb607f29bcdba11a02a62994"
     },
     "V1-24-config-schema字段规则.md": {
       "source": "32f7ef0b171a3bbc27166995df39043a1bca63f057f0ccb224694c90e591dec9",
@@ -466,16 +466,16 @@
       "export": "40fff916e271f819b87b908ecafeeca94361d5b17735c5e797422d21898d97af"
     },
     "V1-28-版本更新与文档维护.md": {
-      "source": "bfa80288bf8a6b78a989e3001c2852ebbc940e325ccef8c0bb6d291b877a3d24",
-      "export": "085477f387658dbbe8897666b1508c72261b53dcc49f4ec1644eda03a5d4be90"
+      "source": "72d1568fd3d0bbfe22e4774af94acc07d54934c9b5c4457af008c4bc44fa2ba7",
+      "export": "532462a7ceb5b5230fb9b2f58adc6ed687dfba1dedc67542c3ee79493bd9ca7b"
     },
     "V1-29-后台设置与日常检查.md": {
       "source": "cf98740a94d021b942f9da43546436885fc6ffa6870ace81c21b2834a1272518",
       "export": "24fe00ffec161bac5dcf50560b688ddd8d84adb758db36d08f62c26df4fff359"
     },
     "V1-30-收银台页面与扩展.md": {
-      "source": "6ed301ea31caad7d43e21746b22df00f63168fce94d0548925d155e94bafda5c",
-      "export": "1d82fbe6205efcfa40d92d5c2bf10431b6f1152d62cc8142159c738743a16773"
+      "source": "8e21fe7c0caace1014b3673d2725e149acc987482263d293fdf74d9eb65a6399",
+      "export": "632c0f028155b8121b3472e38fcb2a78d306a48eaa88b44d9d66245b7cb5f34e"
     },
     "V1-31-登录验证码与请求限流.md": {
       "source": "770c97fa4127b92ee5c01df9e97f9b8781d7540f7d166ab0239f1b8d2983069c",
