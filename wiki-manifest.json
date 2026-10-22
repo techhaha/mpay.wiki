@@ -297,6 +297,10 @@
       "source": "129f776febeb2e3d856ee30e24dcabb16a863719c6889105e3e4a193c32f52e1",
       "export": "129f776febeb2e3d856ee30e24dcabb16a863719c6889105e3e4a193c32f52e1"
     },
+    "examples/epay-create.php": {
+      "source": "4925b6bee49244cb578af4db947367eccf45b10e3f51c70f9b1a3a39e3ef51bf",
+      "export": "4925b6bee49244cb578af4db947367eccf45b10e3f51c70f9b1a3a39e3ef51bf"
+    },
     "examples/epay-sign.php": {
       "source": "dbe776926a259c421fc16b63e56fc2a8ab528e0f2c8d643827886e684e29ecee",
       "export": "dbe776926a259c421fc16b63e56fc2a8ab528e0f2c8d643827886e684e29ecee"
@@ -306,8 +310,8 @@
       "export": "eee0cda376331833cf84a51c594773374a4e8ca01e0d0a62d2828277e6f0fc8a"
     },
     "examples/install-README.md": {
-      "source": "f4861ae6e75fd60ba2d1d08d5b345af88ab59916175fd7b246d6b6626bab9c3d",
-      "export": "f62c7c1485cfba0dca1aa54b2a3dfe94accfe7ac5595084417701349eb0ef35c"
+      "source": "8e2c60556b9ed178e9fbf81bed8500b99ca7ae996756c511b7eeadcfd6a9a5a4",
+      "export": "289a7f47a423d4c54bbfecc0d24b62599e4b4ad311bdbcbc5a7bbcf425afd419"
     },
     "examples/mpay-v1@.service.example": {
       "source": "206b6535355694cf79c7d94682d7265031996e370e869652151132ee078e7255",
@@ -333,17 +337,25 @@
       "source": "010f6a3655d77ac6e1ab1b52b834ebb9aa15faac0ea32add41c361bf25d4bcfa",
       "export": "3b540af7aa2a250e9122b20017c2fb4cdcc741b05bf6cbdb7196a154534ce327"
     },
+    "tools/build-local-api.mjs": {
+      "source": "d7674e4e160b2c0d24dd62fd97316f60e029c262cecca10dfa2458ccf01bf3aa",
+      "export": "d7674e4e160b2c0d24dd62fd97316f60e029c262cecca10dfa2458ccf01bf3aa"
+    },
+    "tools/local-api.template.html": {
+      "source": "26be8d0d64e88d199b9a9284e07ac3e3e5c919175ee17019d8c50d378542f995",
+      "export": "26be8d0d64e88d199b9a9284e07ac3e3e5c919175ee17019d8c50d378542f995"
+    },
     "Wiki-发布工具.md": {
-      "source": "a8a0fc625bc4968ae9429bbb0bd36380df176f9b7b1c27fea42ad012a5eea32a",
-      "export": "17316651fdf037660a50e41f89d5f8e325edc963ec41fdafcf3b6e2e4929da7e"
+      "source": "108c40775e875c433c806211b643870cddc2f11e6cbc9aa45744193dfedc3e36",
+      "export": "c6d19ff95995a509aeac2d1c525421303feadb8763974f055b344d2986a95f3d"
     },
     "tools/render-flows.php": {
       "source": "9ace3a08f2cef3465d1d529404f78b1c2c007564008fb31db59096de0dcb5807",
       "export": "9ace3a08f2cef3465d1d529404f78b1c2c007564008fb31db59096de0dcb5807"
     },
     "tools/wiki.py": {
-      "source": "a8fc813a5722cb95b30af16a47457f20c42f3c820e9eab4746e8228f6d74e42f",
-      "export": "a8fc813a5722cb95b30af16a47457f20c42f3c820e9eab4746e8228f6d74e42f"
+      "source": "97561bbef5e783249d34acb28da405a10e0de38baaed5d90c2a012fc02a7eddd",
+      "export": "97561bbef5e783249d34acb28da405a10e0de38baaed5d90c2a012fc02a7eddd"
     },
     "V1-01-开始阅读.md": {
       "source": "3f5085be683a96e639db1ff8e0117fe9ebf9355d93297592a33ff7c3aace30f7",
@@ -406,8 +418,8 @@
       "export": "0a887aa93d4a653eea726b89af7dda10efee1088de38e3ca89619d7dc4176106"
     },
     "V1-16-易支付V1接口参考.md": {
-      "source": "0535130d822d8022be381d1b3fafdb8261e38190fb05834db0fd0830108fed5f",
-      "export": "4c7600f0ba79c9652420ad804e7bd6a956b6cd048db39e74efc99cb87e1e2272"
+      "source": "5d13bf2a32fe405939c4d69cbeab06933972fec04b586ec37aa671d7ca0119cc",
+      "export": "101fec7c0bd8f989e7e64b12b24f08152e8edc31a3dc5780e383619f1547776e"
     },
     "V1-17-通知验签与联调排障.md": {
       "source": "2a141d5532e4eaea2eefd65e9dae165274d75e1d71ef81957814a07dbdec5218",
@@ -454,8 +466,8 @@
       "export": "40fff916e271f819b87b908ecafeeca94361d5b17735c5e797422d21898d97af"
     },
     "V1-28-版本更新与文档维护.md": {
-      "source": "2dc6e0f8e36cdbeba08d0760a5d5ca413f20319adfa815c155561ddbfbda854d",
-      "export": "f2face251b798aa802cb432f443fe7db1361badc3b52f3da71e1bee2371a8685"
+      "source": "bfa80288bf8a6b78a989e3001c2852ebbc940e325ccef8c0bb6d291b877a3d24",
+      "export": "085477f387658dbbe8897666b1508c72261b53dcc49f4ec1644eda03a5d4be90"
     },
     "V1-29-后台设置与日常检查.md": {
       "source": "cf98740a94d021b942f9da43546436885fc6ffa6870ace81c21b2834a1272518",
