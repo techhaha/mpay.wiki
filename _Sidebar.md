@@ -27,6 +27,8 @@ ThinkPHP 重构版 · v1 分支
 - [12 · 支付宝手机监听](https://github.com/techhaha/mpay/wiki/V1-12-%E6%94%AF%E4%BB%98%E5%AE%9D%E6%89%8B%E6%9C%BA%E7%9B%91%E5%90%AC)
 - [13 · 支付宝账单收款](https://github.com/techhaha/mpay/wiki/V1-13-%E6%94%AF%E4%BB%98%E5%AE%9D%E8%B4%A6%E5%8D%95%E6%94%B6%E6%AC%BE)
 - [14 · 收钱吧码牌收款](https://github.com/techhaha/mpay/wiki/V1-14-%E6%94%B6%E9%92%B1%E5%90%A7%E7%A0%81%E7%89%8C%E6%94%B6%E6%AC%BE)
+- [33 · 银行卡公众号收款](https://github.com/techhaha/mpay/wiki/V1-33-%E9%93%B6%E8%A1%8C%E5%8D%A1%E5%85%AC%E4%BC%97%E5%8F%B7%E6%94%B6%E6%AC%BE)
+- [34 · 动态码免输入插件](https://github.com/techhaha/mpay/wiki/V1-34-%E5%8A%A8%E6%80%81%E7%A0%81%E6%94%B6%E6%AC%BE%E6%8F%92%E4%BB%B6)
 
 ## 业务网站接入
 

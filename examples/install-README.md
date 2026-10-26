@@ -2,7 +2,7 @@
 
 让个人收款更加轻松便捷。
 
-MPAY 是基于 ThinkPHP 与 Layui 的收款管理程序，提供多应用 PID/KEY、收款通道、订单核对、收银台和商户通知，对外支持易支付 V1 接口。内置微信手机/PC、支付宝手机、支付宝账单和收钱吧码牌四个监听插件。
+MPAY 是基于 ThinkPHP 与 Layui 的收款管理程序，提供多应用 PID/KEY、收款通道、订单核对、收银台和商户通知，对外支持易支付 V1 接口。内置微信手机/PC、支付宝手机、支付宝账单、收钱吧码牌和中行/建行/工行银行卡监听，另有易支付 V1 平台插件。银行卡使用微信监听工具读取对应银行公众号的完整动账消息。
 
 ## 安装要求
 
@@ -10,6 +10,8 @@ MPAY 是基于 ThinkPHP 与 Layui 的收款管理程序，提供多应用 PID/KE
 - MySQL 5.7.9 及以上，使用独立空数据库；MySQL 5.7.44 满足要求。
 - PHP 扩展：PDO MySQL、cURL、OpenSSL、mbstring、DOM、GD、fileinfo、BCMath、ctype、iconv；libcurl 7.59.0 及以上。
 - Nginx 或 Apache，支持 HTTP 或 HTTPS 站点。无需 Redis、消息队列或 Workerman。
+
+GMP 按插件需要启用，不影响基础版安装；需要的插件会在配置说明中提示，国密 SDK 已由 V1 基础版提供，不要求客户另外安装国密 Composer 包。Ubuntu/Debian 的宝塔安装 GMP 失败且提示缺少 GMP 库或头文件时，在宝塔左侧“终端”执行 `sudo apt-get install libgmp-dev`，再回 PHP 扩展页面重新安装 GMP。使用这类插件前，分别确认网站及监听 PHP 的扩展加载情况；调整后重启相应 PHP 服务和任务。
 
 ## 安装步骤
 
@@ -46,6 +48,7 @@ HTTP 和 HTTPS 都可以访问，不需要填写 `COOKIE_SECURE` 或固定站点
 app/                  程序代码及内置插件
 config/               程序配置
 database/migrations/  一份最终新装建表定义
+database/seeds/       初装支付方式及品牌图片声明
 public/               网站公开入口、前端资源及空 storage 目录
 public/docs/          本地易支付 V1 接口文档及文本示例
 route/                路由

@@ -2,11 +2,15 @@
 
 本合同用于 `PayPluginInterface::getConfigSchema()` 和后台动态配置表单。插件主类通过薄 `BasePayment` 复用元信息读取和配置保存，自行声明字段、默认值、校验及说明；服务不根据插件编码补字段或使用说明。元信息经“刷新插件”同步到插件目录表，表单只使用已同步定义。
 
+银行卡插件同样使用这些通用字段规则，声明户名、卡号、付款有效期、偏移上限及通知认证参数，不增加银行专用控件或后端补字段。范围与用途见[银行卡公众号收款](https://github.com/techhaha/mpay/wiki/V1-33-%E9%93%B6%E8%A1%8C%E5%8D%A1%E5%85%AC%E4%BC%97%E5%8F%B7%E6%94%B6%E6%AC%BE#启用与配置)。
+
 采集调度选项 `prelogin` 属于插件代码元信息，通过 `isPreloginEnabled(): bool` 读取，默认 false；它不是 schema 字段属性，不会自动生成通道表单，也不作为可编辑参数写入数据库。接口和运行约定见[主动采集](https://github.com/techhaha/mpay/wiki/V1-25-%E4%B8%BB%E5%8A%A8%E9%87%87%E9%9B%86%E4%B8%8E%E4%BC%9A%E8%AF%9D%E5%8D%8F%E4%BD%9C)。
 
 ## 描述信息
 
 `getDescription(): string` 返回插件的使用说明。可以从主类 `$paymentInfo['description']` 读取；未定义时返回空字符串。空白说明不显示说明区域。支持纯文本和换行，最多 8192 字节，不解析 HTML、Markdown 或脚本。
+
+插件有额外运行条件时，例如 SM2 登录需要 GMP，应在自身 description 中说明安装、启用和必要的失败处理；基础安装不统一检查 GMP。公共表单如实展示插件声明，不按插件编码追加说明或调用系统安装命令。国密 SDK 由 V1 基础版提供，用户无需安装国密 Composer 依赖。
 
 字段 `help` 是该字段的说明，非空才显示帮助入口。上传格式提示、平台账号填写方式等由插件自行声明。公共表单只提供控件、保存/取消、校验和执行反馈。支付结果 `presentation.pay_params` 的付款说明与插件配置说明是不同合同。
 
