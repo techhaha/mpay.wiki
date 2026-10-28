@@ -17,7 +17,7 @@ ThinkPHP 重构版 · v1 分支
 - [06 · 收款通道与支付方式](https://github.com/techhaha/mpay/wiki/V1-06-%E6%94%B6%E6%AC%BE%E9%80%9A%E9%81%93%E4%B8%8E%E6%94%AF%E4%BB%98%E6%96%B9%E5%BC%8F)
 - [07 · 插件管理与配置约定](https://github.com/techhaha/mpay/wiki/V1-07-%E6%8F%92%E4%BB%B6%E7%AE%A1%E7%90%86%E4%B8%8E%E9%85%8D%E7%BD%AE%E7%BA%A6%E5%AE%9A)
 - [08 · 默认路由与轮询策略](https://github.com/techhaha/mpay/wiki/V1-08-%E9%BB%98%E8%AE%A4%E8%B7%AF%E7%94%B1%E4%B8%8E%E8%BD%AE%E8%AF%A2%E7%AD%96%E7%95%A5)
-- [09 · 订单与到账流水](https://github.com/techhaha/mpay/wiki/V1-09-%E8%AE%A2%E5%8D%95%E4%B8%8E%E5%88%B0%E8%B4%A6%E6%B5%81%E6%B0%B4)
+- [09 · 订单与收款回调](https://github.com/techhaha/mpay/wiki/V1-09-%E8%AE%A2%E5%8D%95%E4%B8%8E%E5%88%B0%E8%B4%A6%E6%B5%81%E6%B0%B4)
 - [10 · 商户通知与人工处理](https://github.com/techhaha/mpay/wiki/V1-10-%E5%95%86%E6%88%B7%E9%80%9A%E7%9F%A5%E4%B8%8E%E4%BA%BA%E5%B7%A5%E5%A4%84%E7%90%86)
 - [29 · 后台设置与日常检查](https://github.com/techhaha/mpay/wiki/V1-29-%E5%90%8E%E5%8F%B0%E8%AE%BE%E7%BD%AE%E4%B8%8E%E6%97%A5%E5%B8%B8%E6%A3%80%E6%9F%A5)
 
