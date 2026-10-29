@@ -450,16 +450,16 @@
       "export": "b485c6341165daa0fbb548cf2265fb8642d44ef565fd3cd1913949f6b04defa9"
     },
     "V1-23-支付插件开发.md": {
-      "source": "adb3e1ed86a4813f7f0b76677f6f74a9b58816730632654879c07825d99b00fc",
-      "export": "68b40b89124ba924f92f4f27a1935cba08e176e8a01cdedfa4d481ada15cb491"
+      "source": "7d6b34db55b1eecb9e9aa017ec3fb20ad8098eab24f625aea07f2fcbe57bd3f1",
+      "export": "b65a985147ee1c93bd335cafc3561f8614876b10531de1d904f86417e588c615"
     },
     "V1-24-config-schema字段规则.md": {
       "source": "ffd780275e1880b7f8dbdef704388cdd02fa8327b1d3f0de6eec5f56be70190d",
       "export": "67255c7db1d919051eff72ae37f037806ae8cc7d4e03949be053c17b0cc4837a"
     },
     "V1-25-主动采集与会话协作.md": {
-      "source": "22cd477a0d42dfae1eb1410718c70595e59e3cc41f5f940a7364647a1a742e9c",
-      "export": "85c9823977efa8fcdc5651a0ae060ecc4cbe6dd890b38fb57c1c22feed5a54a8"
+      "source": "3d64da6d08c9d9375d596e81e402cbdb63d30ff3bee36dd262b033ef7309677f",
+      "export": "409223dafc06045e9e90cbfae93326813fee80accb0e6514389a805befc2c3b8"
     },
     "V1-26-前端组件与主题.md": {
       "source": "9f3f02b00a1e836aa34546db5c6d2c28b0445c44b9e5ba735c3f70e056f90f32",
@@ -478,16 +478,16 @@
       "export": "889f61431577607dab03eb4a2bbf170314b79386e59301b476018e7f81e76e03"
     },
     "V1-30-收银台页面与扩展.md": {
-      "source": "00586dacc137795ae0edee40fa8ea8979c3100ef1502279cfd86d1ffff75688c",
-      "export": "fb24487c1fb5f63fd63346c19cded2ab65bc6385213d8d7e6726f3f64f3c38e0"
+      "source": "299de0bb4aab9dc2ba60053bf974d931deb03e43897699d669d2f105be18a9d2",
+      "export": "a8701abe030fd5ec4066a696567eb5676bf9239e68e1c709e4bdd4c82151d5dc"
     },
     "V1-31-登录验证码与请求限流.md": {
       "source": "770c97fa4127b92ee5c01df9e97f9b8781d7540f7d166ab0239f1b8d2983069c",
       "export": "9888cfaa0c89e026e18894086271037d4d7a71664c3ae37ead4903fa50c7d032"
     },
     "V1-32-业务边界与回归验收.md": {
-      "source": "7665a68251f688758cab6d0c1e959556d5f0915dd9b8df1089750535c84060b7",
-      "export": "5b0cf6797e6acc7c5cf7af6287f855f3edcd826933f82f5590d33508299609e5"
+      "source": "38072f98fa6738c5c5efb0f0503f86323395a50e64816e16ad0232b393d68dd5",
+      "export": "5dd31f4588ff7011ac0b46f206c8f6c3cd4d35c384664ef5571df0c750b9709f"
     },
     "V1-33-银行卡公众号收款.md": {
       "source": "812d2e244e255a11c92f857ad13574d035be41a7896e3def7ce7524b6db9cef5",
