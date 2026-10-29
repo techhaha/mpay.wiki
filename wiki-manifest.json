@@ -386,8 +386,8 @@
       "export": "0861b106525e26ecaa0ad3b9bdde637f58d373b23f66d123b2805eed6e0827bf"
     },
     "V1-07-插件管理与配置约定.md": {
-      "source": "bed8658635b2e75a7847260b3f34c8b0bbc3f0aef211657af8738ea12b97f21e",
-      "export": "0b2dc27e925ac63bc77ca5a1cf239fd67cd8b596e02285893c52d2a303555377"
+      "source": "2429f3baf9547b7088c073aca7ea8c4809fc43eef884b1b8056c403978f8c8cc",
+      "export": "d49e0a7adf2002c08307517e35154c256f041c759d33a8344d27c6ef5a23b2fa"
     },
     "V1-08-默认路由与轮询策略.md": {
       "source": "54d5b82b3608b822e949a2e4ba1bd763f3408f6217acd5d9288f7ba921c479e4",
@@ -410,8 +410,8 @@
       "export": "7048be06320de2dc5b3e4990d140a236f764f81aacf3e7a0f3d96c9466f5f08b"
     },
     "V1-13-支付宝账单收款.md": {
-      "source": "9a6bca462ed377b60329a2c923e5e1caa6dc68e422b04ab9361f5b72cae15502",
-      "export": "f86e80d788b364276cfc234d13eb4c46d6f78f8ddb585dcd6c67cd4c988211bd"
+      "source": "c89707225f9fae9a982a8cb990714f848d527e0c3ac1d342f57d3f117ddc8bf6",
+      "export": "7908fc0a05d78ee7cfb63f71be9ae88cb19042397139446117660102c16a1c89"
     },
     "V1-14-收钱吧码牌收款.md": {
       "source": "8e1f48a3d081f0c05a25848e692d26206c8f2c4d2964388b14a612ae246f84b9",
@@ -458,8 +458,8 @@
       "export": "67255c7db1d919051eff72ae37f037806ae8cc7d4e03949be053c17b0cc4837a"
     },
     "V1-25-主动采集与会话协作.md": {
-      "source": "3d64da6d08c9d9375d596e81e402cbdb63d30ff3bee36dd262b033ef7309677f",
-      "export": "409223dafc06045e9e90cbfae93326813fee80accb0e6514389a805befc2c3b8"
+      "source": "2194254adc50d5b0cc40b2e6d8684d859e99d801a69828f86af93ec1a4439dbd",
+      "export": "2c2ec6c97a1f28d279b8ae62f27d11473d8e610a179f1ff1a7844cf9761f97eb"
     },
     "V1-26-前端组件与主题.md": {
       "source": "9f3f02b00a1e836aa34546db5c6d2c28b0445c44b9e5ba735c3f70e056f90f32",
@@ -486,12 +486,12 @@
       "export": "9888cfaa0c89e026e18894086271037d4d7a71664c3ae37ead4903fa50c7d032"
     },
     "V1-32-业务边界与回归验收.md": {
-      "source": "38072f98fa6738c5c5efb0f0503f86323395a50e64816e16ad0232b393d68dd5",
-      "export": "5dd31f4588ff7011ac0b46f206c8f6c3cd4d35c384664ef5571df0c750b9709f"
+      "source": "e9228980b601c2556ba209f7a65164235b11c4c19a215cc6082307158e6d9fa1",
+      "export": "8933ed0c90d4c78e6542b823fa5ab8136fd28c9d0a93189d2cf401c61f9eb089"
     },
     "V1-33-银行卡公众号收款.md": {
-      "source": "812d2e244e255a11c92f857ad13574d035be41a7896e3def7ce7524b6db9cef5",
-      "export": "04b5230e895d4dc85ab67c52a9695a6e66d56be507ba186ddf7742b3f7b329f1"
+      "source": "17d9a9a14acfabe164c6fdfe43824e0ce7453d3eb22c8f0e4eed7cc5ae0f4d16",
+      "export": "31447aa7b0a84fa068f87f91f42f218a7e2ac13c61461b6357943bb2099f11e7"
     },
     "V1-34-动态码收款插件.md": {
       "source": "4f6fb3210ab3f9af303f9186fecfc3828e24e04d087a7017c9f9adc8f9160bd9",
