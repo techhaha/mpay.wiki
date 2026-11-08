@@ -6,8 +6,8 @@
       "export": "8ada7c70333e188236017ff0e88e56242b895ad8c3e5b9750e7906e219cd5155"
     },
     "_Sidebar.md": {
-      "source": "2d71c976bc20bd5e9213ba3bc248c032d288efd3376f92818d9b662db6585c36",
-      "export": "13836038c648c96f4cda6cc4b3b6d109334efd0360d1c62e06608341ea7ebfc8"
+      "source": "b6c15eca5e08fa5fc1196a87deed748f4b3e4ac70a55f75704c73080aca2a57e",
+      "export": "38554106159b278a052b763b892dc21ed54cbd608cb51a00e9a347eb9c24708b"
     },
     "assets/application-routes.jpg": {
       "source": "19e090cfd1e064a6438afe67e1fe1a5e939b88d6bf424430584b3c3736db0c25",
@@ -338,8 +338,8 @@
       "export": "7bab918154f8ccfe55a5f263795474b667783568656fab00e0a36ded1ce040da"
     },
     "Home.md": {
-      "source": "ecd8b79e9e3227b4283993d11b65b1c15f549e3e3e53c9622feeb76fce9631c8",
-      "export": "0e483d5ec1b042b17327ce0f4031913b38aec61025260bb0080aa6492bb69dc9"
+      "source": "9ceba766804ae8e8aa9b307b3d3c43ccb91cb498f4bd96841bc0d6d3d279aaca",
+      "export": "b8cf5426777086f85522d1ce51667f8e1fc8255336781e34a175c5d5fef20c83"
     },
     "tools/build-local-api.mjs": {
       "source": "d7674e4e160b2c0d24dd62fd97316f60e029c262cecca10dfa2458ccf01bf3aa",
@@ -402,8 +402,8 @@
       "export": "b4b63bc7aba9b5a0872156b2b72867f3631818513862e69fedcc416c38b63a19"
     },
     "V1-11-微信手机与PC监听.md": {
-      "source": "f3fb7979229f87cbbc15565773b9bdd3900bab498b97e0c470a174d74415fc27",
-      "export": "8551237db1a95a02deb39941a0a4bad849a0cd2ce970daa9326f70c56980f24f"
+      "source": "7086d0aa0c65b57837f7ce4a7df24f35c62c2bc4ab94704c3af98151f41fc770",
+      "export": "45e4579e67aa4cd84c6e0f5e1eefd29534b3e9d261a089bcee4d1bddfc952f88"
     },
     "V1-12-支付宝手机监听.md": {
       "source": "93e7a803f8da97b730ad622057cbaaace3e3d5ec411bfac6a1b444ed183eb426",
@@ -430,16 +430,16 @@
       "export": "ab0961003f898060f4f50392da0ebaff15ecc3d340477f1c2451e681db240a09"
     },
     "V1-18-部署与后台任务.md": {
-      "source": "0ab127b1369f79b9a5d55813ec9e09037ca8be85eedbeb9cc9372583f93a0c80",
-      "export": "a0d0357f1a1fa3a901af5ddc742c2341cd4ae112bd8ed41695b2df4020ae6e70"
+      "source": "2c10be4e93645350fa8d5f621677d9df60321a93f01edeb10454208d6db1c2ac",
+      "export": "10bb8d4f2e90cf81bb460f7dfa68ae420ce98a49cd7c292641f2f1a298062d05"
     },
     "V1-19-备份恢复与域名迁移.md": {
       "source": "96deaf3bca8956df3d99c4e781dc467adbdb7812a30327e83b3bb78f0753c60c",
       "export": "863aaa63ff70aa7f8cd1a1a0780c9eb7d429cb3fe4f0e6be5010ab753401b409"
     },
     "V1-20-常见问题与运行排查.md": {
-      "source": "8192c7698f3c6a1dc0b79f3aa162b0b8f359a17fc6d4b08cbd006ea48bf932a5",
-      "export": "7a766d7c7cce1f977160180b2fc7876ec7bc2e60bc5e16ea151490875f345f90"
+      "source": "e85582d0010648944c655516603188db73c9b1450714b59512bc279e938a7bc4",
+      "export": "279664a5f03a1666b7322e3f8161dbdd1ab0fb40a15ec460471f3aef01cd281a"
     },
     "V1-21-开发环境与目录结构.md": {
       "source": "682b7c89775750a921244d4fbd7457fa205dd23312eeffa1b79981eecaaf94a2",
@@ -450,8 +450,8 @@
       "export": "b485c6341165daa0fbb548cf2265fb8642d44ef565fd3cd1913949f6b04defa9"
     },
     "V1-23-支付插件开发.md": {
-      "source": "7d6b34db55b1eecb9e9aa017ec3fb20ad8098eab24f625aea07f2fcbe57bd3f1",
-      "export": "b65a985147ee1c93bd335cafc3561f8614876b10531de1d904f86417e588c615"
+      "source": "ce827ea6759d316793ad51cd1b44a76a4f413b7f02d1dfef227e81efc21d1847",
+      "export": "d915e6871e6e497fe5ce30794b25d1e0de8316cbb241029b15be819d3fd1a34f"
     },
     "V1-24-config-schema字段规则.md": {
       "source": "ffd780275e1880b7f8dbdef704388cdd02fa8327b1d3f0de6eec5f56be70190d",
@@ -482,8 +482,8 @@
       "export": "a8701abe030fd5ec4066a696567eb5676bf9239e68e1c709e4bdd4c82151d5dc"
     },
     "V1-31-登录验证码与请求限流.md": {
-      "source": "44a033aa58fe8f938ee8808f79ca778bdd05bf1d7c710c5fa6a5cbb09cfceb0d",
-      "export": "a0865d44954ccd73cb417253b839d0d1898511496667c1d6192b797d75410fff"
+      "source": "b69ac0ad968daebf45baa2895b87f0cbae45901b7e1fbba309ec31f4a4a507f7",
+      "export": "402ad903d94a67476305e6f63dc749444f3318ff33f80d0f5f1ed7ac72da12fa"
     },
     "V1-32-业务边界与回归验收.md": {
       "source": "cc92eb82f2ae920edcf844139f30c1bae0037e02846161673b82cad0c23915df",
@@ -500,6 +500,14 @@
     "V1-35-易支付平台接入.md": {
       "source": "23752b9381f30e87466156bb582a8d9d1166af2d40aa0ab66be2089b57caba56",
       "export": "c9b46027987d1eb12aff874670692910c2f885580640dff2f37724ef70b8e89b"
+    },
+    "V1-36-Android监听助手.md": {
+      "source": "071bc56ddd213a29d75c5995c8286b154541a914b6b0c3d2c6a9caf5bb1e9f8f",
+      "export": "071bc56ddd213a29d75c5995c8286b154541a914b6b0c3d2c6a9caf5bb1e9f8f"
+    },
+    "V1-37-Android客户端开发与构建.md": {
+      "source": "8b8112fea5ce6ed932d945787ca8701df7e908ee04deb57d63db83b9862c1b79",
+      "export": "6c36885561f7d837106a937515cc636e0f43a4623b7040d5b86238d068c01448"
     },
     "新手-准备资料与名词.md": {
       "source": "d985e502034592a488bcb19dd591480f8b2a5cdd833a41a2c57b59f643b5240a",

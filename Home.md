@@ -54,6 +54,7 @@
 - [33 · 银行卡公众号收款](https://github.com/techhaha/mpay/wiki/V1-33-%E9%93%B6%E8%A1%8C%E5%8D%A1%E5%85%AC%E4%BC%97%E5%8F%B7%E6%94%B6%E6%AC%BE)
 - [34 · 动态码免输入插件](https://github.com/techhaha/mpay/wiki/V1-34-%E5%8A%A8%E6%80%81%E7%A0%81%E6%94%B6%E6%AC%BE%E6%8F%92%E4%BB%B6)
 - [35 · 易支付平台接入](https://github.com/techhaha/mpay/wiki/V1-35-%E6%98%93%E6%94%AF%E4%BB%98%E5%B9%B3%E5%8F%B0%E6%8E%A5%E5%85%A5)
+- [36 · Android 监听助手](https://github.com/techhaha/mpay/wiki/V1-36-Android%E7%9B%91%E5%90%AC%E5%8A%A9%E6%89%8B)
 
 ## 业务网站接入
 
@@ -82,6 +83,7 @@
 - [27 · 数据库表与字段字典](https://github.com/techhaha/mpay/wiki/V1-27-%E6%95%B0%E6%8D%AE%E5%BA%93%E8%A1%A8%E4%B8%8E%E5%AD%97%E6%AE%B5%E5%AD%97%E5%85%B8)
 - [30 · 收银台页面与扩展](https://github.com/techhaha/mpay/wiki/V1-30-%E6%94%B6%E9%93%B6%E5%8F%B0%E9%A1%B5%E9%9D%A2%E4%B8%8E%E6%89%A9%E5%B1%95)
 - [32 · 业务边界与回归验收](https://github.com/techhaha/mpay/wiki/V1-32-%E4%B8%9A%E5%8A%A1%E8%BE%B9%E7%95%8C%E4%B8%8E%E5%9B%9E%E5%BD%92%E9%AA%8C%E6%94%B6)
+- [37 · Android 客户端开发与构建](https://github.com/techhaha/mpay/wiki/V1-37-Android%E5%AE%A2%E6%88%B7%E7%AB%AF%E5%BC%80%E5%8F%91%E4%B8%8E%E6%9E%84%E5%BB%BA)
 
 ## 版本与反馈
 
