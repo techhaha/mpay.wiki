@@ -31,6 +31,7 @@ ThinkPHP 重构版 · v1 分支
 - [34 · 动态码免输入插件](https://github.com/techhaha/mpay/wiki/V1-34-%E5%8A%A8%E6%80%81%E7%A0%81%E6%94%B6%E6%AC%BE%E6%8F%92%E4%BB%B6)
 - [35 · 易支付平台接入](https://github.com/techhaha/mpay/wiki/V1-35-%E6%98%93%E6%94%AF%E4%BB%98%E5%B9%B3%E5%8F%B0%E6%8E%A5%E5%85%A5)
 - [36 · Android 监听助手](https://github.com/techhaha/mpay/wiki/V1-36-Android%E7%9B%91%E5%90%AC%E5%8A%A9%E6%89%8B)
+- [38 · PC 微信公众号监听助手](https://github.com/techhaha/mpay/wiki/V1-38-PC%E7%9B%91%E5%90%AC%E5%8A%A9%E6%89%8B)
 
 ## 业务网站接入
 
